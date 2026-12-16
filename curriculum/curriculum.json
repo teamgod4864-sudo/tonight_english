@@ -1,7 +1,7 @@
 {
- "version": "1.0.0",
- "updated": "2026-12-16",
- "note": "첫 버전: 4단계 15레슨",
+ "version": "1.1.0",
+ "updated": "2026-12-17",
+ "note": "트랙 분리(일상/비즈니스), 비즈니스 6레슨 추가, 레슨별 발음 포인트",
  "stages": [
   {
    "title": "1단계 · 말문 다시 열기",
@@ -78,7 +78,17 @@
      "en": "Not really, same as usual.",
      "ko": "딱히, 늘 똑같지 뭐."
     }
-   ]
+   ],
+   "pron": {
+    "key": "iee",
+    "words": [
+     "busy",
+     "been",
+     "it's",
+     "with",
+     "lately"
+    ]
+   }
   },
   {
    "id": "l2",
@@ -137,7 +147,17 @@
      "en": "I got up around six and went for a run.",
      "ko": "6시쯤 일어나서 달리기하러 갔어."
     }
-   ]
+   ],
+   "pron": {
+    "key": "rl",
+    "words": [
+     "around",
+     "call",
+     "grab",
+     "really",
+     "early"
+    ]
+   }
   },
   {
    "id": "l3",
@@ -196,7 +216,17 @@
      "en": "Thanks, I think I can figure it out.",
      "ko": "고마워, 내가 해결할 수 있을 것 같아."
     }
-   ]
+   ],
+   "pron": {
+    "key": "fp",
+    "words": [
+     "figure",
+     "forward",
+     "off",
+     "friend",
+     "for"
+    ]
+   }
   },
   {
    "id": "l4",
@@ -255,7 +285,17 @@
      "en": "No worries. Send it to me.",
      "ko": "걱정 마. 나한테 보내줘."
     }
-   ]
+   ],
+   "pron": {
+    "key": "final",
+    "words": [
+     "could",
+     "mind",
+     "sit",
+     "take",
+     "think"
+    ]
+   }
   },
   {
    "id": "l5",
@@ -314,7 +354,16 @@
      "en": "To go, please.",
      "ko": "가져갈게요."
     }
-   ]
+   ],
+   "pron": {
+    "key": "linking",
+    "words": [
+     "Can I get a latte?",
+     "For here or to go?",
+     "Is this seat taken?",
+     "Could we get the check?"
+    ]
+   }
   },
   {
    "id": "l6",
@@ -373,7 +422,17 @@
      "en": "Can we push it back to eight?",
      "ko": "8시로 미뤄도 될까?"
     }
-   ]
+   ],
+   "pron": {
+    "key": "th",
+    "words": [
+     "this",
+     "that",
+     "the",
+     "think",
+     "Thursday"
+    ]
+   }
   },
   {
    "id": "l7",
@@ -432,7 +491,17 @@
      "en": "Go straight and take the second left.",
      "ko": "직진하다가 두 번째 길에서 좌회전하세요."
     }
-   ]
+   ],
+   "pron": {
+    "key": "rl",
+    "words": [
+     "right",
+     "left",
+     "lost",
+     "line",
+     "straight"
+    ]
+   }
   },
   {
    "id": "l8",
@@ -491,7 +560,17 @@
      "en": "I'm into running and hiking.",
      "ko": "달리기랑 하이킹에 빠져 있어."
     }
-   ]
+   ],
+   "pron": {
+    "key": "vb",
+    "words": [
+     "very",
+     "have",
+     "love",
+     "view",
+     "but"
+    ]
+   }
   },
   {
    "id": "l9",
@@ -550,7 +629,16 @@
      "en": "Yeah, it was cold, but the view was amazing.",
      "ko": "응, 추웠는데 경치가 끝내줬어."
     }
-   ]
+   ],
+   "pron": {
+    "key": "intonation",
+    "words": [
+     "How was your weekend?",
+     "Have you been here before?",
+     "No way!",
+     "What do you do for fun?"
+    ]
+   }
   },
   {
    "id": "l10",
@@ -609,7 +697,17 @@
      "en": "I've been with the company for five years.",
      "ko": "회사에 다닌 지 5년 됐습니다."
     }
-   ]
+   ],
+   "pron": {
+    "key": "stress",
+    "words": [
+     "QUAL-i-ty",
+     "PRO-cess",
+     "COM-pa-ny",
+     "im-PROVE",
+     "op-er-A-tions"
+    ]
+   }
   },
   {
    "id": "l11",
@@ -668,7 +766,17 @@
      "en": "How about three? I'll send you an invite.",
      "ko": "3시는 어떠세요? 초대장 보내 드릴게요."
     }
-   ]
+   ],
+   "pron": {
+    "key": "th",
+    "words": [
+     "Thursday",
+     "three",
+     "with",
+     "think",
+     "the"
+    ]
+   }
   },
   {
    "id": "l12",
@@ -727,7 +835,223 @@
      "en": "Great, we're on the same page.",
      "ko": "좋아요, 같은 생각이네요."
     }
-   ]
+   ],
+   "pron": {
+    "key": "rl",
+    "words": [
+     "clarify",
+     "release",
+     "right",
+     "already",
+     "later"
+    ]
+   }
+  },
+  {
+   "id": "l16",
+   "stage": 2,
+   "title": "화상회의 시작과 진행",
+   "items": [
+    {
+     "e": "Can you hear me okay?",
+     "k": "제 목소리 잘 들리세요?",
+     "s": "Can you [hear] me okay?",
+     "sk": "제 목소리 잘 들리세요?"
+    },
+    {
+     "e": "You're on mute.",
+     "k": "음소거 되어 있어요.",
+     "s": "Sorry, you're on [mute].",
+     "sk": "죄송한데 음소거 되어 있어요."
+    },
+    {
+     "e": "Let me share my screen.",
+     "k": "화면 공유할게요.",
+     "s": "Let me [share] my screen.",
+     "sk": "제 화면 공유할게요."
+    },
+    {
+     "e": "You're breaking up.",
+     "k": "소리가 끊겨요.",
+     "s": "Sorry, you're breaking [up].",
+     "sk": "죄송해요, 소리가 끊겨요."
+    },
+    {
+     "e": "Let's get started.",
+     "k": "시작하죠.",
+     "s": "Okay, let's get [started].",
+     "sk": "자, 시작하죠."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Hi everyone. Can you hear me okay?",
+     "ko": "안녕하세요 여러분. 제 목소리 잘 들리세요?"
+    },
+    {
+     "who": "B",
+     "en": "Yes, loud and clear. Let's get started.",
+     "ko": "네, 잘 들려요. 시작하죠."
+    },
+    {
+     "who": "A",
+     "en": "Great. Let me share my screen.",
+     "ko": "좋아요. 화면 공유할게요."
+    },
+    {
+     "who": "B",
+     "en": "Sorry, you're breaking up a little.",
+     "ko": "죄송한데 소리가 조금 끊겨요."
+    }
+   ],
+   "pron": {
+    "key": "linking",
+    "words": [
+     "Can you hear me?",
+     "Let me share it.",
+     "You're breaking up.",
+     "Let's get started."
+    ]
+   }
+  },
+  {
+   "id": "l17",
+   "stage": 2,
+   "title": "진행 상황 보고",
+   "items": [
+    {
+     "e": "We're on track.",
+     "k": "일정대로 진행 중입니다.",
+     "s": "The project is on [track].",
+     "sk": "프로젝트는 일정대로 진행 중입니다."
+    },
+    {
+     "e": "We're behind schedule.",
+     "k": "일정이 지연되고 있습니다.",
+     "s": "We're a week behind [schedule].",
+     "sk": "일정이 일주일 지연되고 있습니다."
+    },
+    {
+     "e": "It's almost done.",
+     "k": "거의 끝났습니다.",
+     "s": "The test report is almost [done].",
+     "sk": "테스트 보고서는 거의 끝났습니다."
+    },
+    {
+     "e": "The next step is to ~",
+     "k": "다음 단계는 ~입니다",
+     "s": "The next [step] is to check the results.",
+     "sk": "다음 단계는 결과 확인입니다."
+    },
+    {
+     "e": "by the end of the week",
+     "k": "이번 주 말까지",
+     "s": "I'll finish it by the end of the [week].",
+     "sk": "이번 주 말까지 끝내겠습니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "How's the project going?",
+     "ko": "프로젝트 어떻게 되고 있어요?"
+    },
+    {
+     "who": "B",
+     "en": "We're on track. The test report is almost done.",
+     "ko": "일정대로 가고 있어요. 테스트 보고서는 거의 끝났습니다."
+    },
+    {
+     "who": "A",
+     "en": "What's the next step?",
+     "ko": "다음 단계는 뭐예요?"
+    },
+    {
+     "who": "B",
+     "en": "The next step is to review the results by the end of the week.",
+     "ko": "다음 단계는 이번 주 말까지 결과를 검토하는 겁니다."
+    }
+   ],
+   "pron": {
+    "key": "iee",
+    "words": [
+     "week",
+     "it's",
+     "finish",
+     "team",
+     "is"
+    ]
+   }
+  },
+  {
+   "id": "l18",
+   "stage": 2,
+   "title": "요청과 후속 연락",
+   "items": [
+    {
+     "e": "Could you send me ~?",
+     "k": "~ 보내 주실 수 있나요?",
+     "s": "Could you [send] me the file?",
+     "sk": "파일 보내 주실 수 있나요?"
+    },
+    {
+     "e": "I'm following up on ~",
+     "k": "~ 관련해서 다시 연락드립니다",
+     "s": "I'm [following] up on my last email.",
+     "sk": "지난 메일 관련해서 다시 연락드립니다."
+    },
+    {
+     "e": "Just a quick reminder",
+     "k": "간단히 다시 알려 드리면",
+     "s": "Just a quick [reminder] about the deadline.",
+     "sk": "마감일 관련해 간단히 다시 알려 드립니다."
+    },
+    {
+     "e": "at your earliest convenience",
+     "k": "편하실 때 최대한 빨리",
+     "s": "Please reply at your earliest [convenience].",
+     "sk": "편하실 때 최대한 빨리 답장 부탁드립니다."
+    },
+    {
+     "e": "Thanks for getting back to me.",
+     "k": "답장 주셔서 감사합니다.",
+     "s": "Thanks for getting [back] to me.",
+     "sk": "답장 주셔서 감사합니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Hi, this is Jenny from the supplier team.",
+     "ko": "안녕하세요, 협력사 팀 제니입니다."
+    },
+    {
+     "who": "B",
+     "en": "Hi Jenny. I'm following up on the test data.",
+     "ko": "안녕하세요 제니. 테스트 데이터 관련해서 다시 연락드렸어요."
+    },
+    {
+     "who": "A",
+     "en": "Sorry for the delay. I'll send it today.",
+     "ko": "늦어서 죄송해요. 오늘 보내 드릴게요."
+    },
+    {
+     "who": "B",
+     "en": "Thanks. Please send it at your earliest convenience.",
+     "ko": "감사합니다. 최대한 빨리 보내 주세요."
+    }
+   ],
+   "pron": {
+    "key": "fp",
+    "words": [
+     "follow",
+     "file",
+     "first",
+     "feedback",
+     "phone"
+    ]
+   }
   },
   {
    "id": "l13",
@@ -786,7 +1110,17 @@
      "en": "It's still under investigation. We'll keep you posted.",
      "ko": "아직 조사 중입니다. 계속 알려 드리겠습니다."
     }
-   ]
+   ],
+   "pron": {
+    "key": "ed",
+    "words": [
+     "replaced",
+     "fixed",
+     "posted",
+     "tested",
+     "checked"
+    ]
+   }
   },
   {
    "id": "l14",
@@ -845,7 +1179,17 @@
      "en": "What if we only inspect the critical parts?",
      "ko": "핵심 부품만 검사하면 어떨까요?"
     }
-   ]
+   ],
+   "pron": {
+    "key": "vb",
+    "words": [
+     "advantage",
+     "very",
+     "value",
+     "over",
+     "verify"
+    ]
+   }
   },
   {
    "id": "l15",
@@ -904,7 +1248,414 @@
      "en": "Once that's done, we run a full test. Any questions so far?",
      "ko": "그게 끝나면 전체 테스트를 진행합니다. 여기까지 질문 있으세요?"
     }
+   ],
+   "pron": {
+    "key": "final",
+    "words": [
+     "first",
+     "check",
+     "test",
+     "point",
+     "missed"
+    ]
+   }
+  },
+  {
+   "id": "l19",
+   "stage": 3,
+   "title": "수치와 추세 설명",
+   "items": [
+    {
+     "e": "increased by ~",
+     "k": "~만큼 증가했다",
+     "s": "Defects increased by [fifteen] percent.",
+     "sk": "불량이 15% 증가했습니다."
+    },
+    {
+     "e": "dropped to ~",
+     "k": "~로 떨어졌다",
+     "s": "The error rate dropped to [three] percent.",
+     "sk": "오류율이 3%로 떨어졌습니다."
+    },
+    {
+     "e": "stayed the same",
+     "k": "변동 없었다",
+     "s": "Production stayed the [same] this month.",
+     "sk": "이번 달 생산량은 변동이 없었습니다."
+    },
+    {
+     "e": "compared to last month",
+     "k": "지난달 대비",
+     "s": "That's lower compared to last [month].",
+     "sk": "지난달 대비 낮은 수치입니다."
+    },
+    {
+     "e": "As you can see,",
+     "k": "보시다시피",
+     "s": "As you can [see], the trend is improving.",
+     "sk": "보시다시피 추세가 개선되고 있습니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "How were the quality numbers this month?",
+     "ko": "이번 달 품질 수치는 어땠어요?"
+    },
+    {
+     "who": "B",
+     "en": "As you can see, defects dropped to three percent.",
+     "ko": "보시다시피 불량이 3%로 떨어졌습니다."
+    },
+    {
+     "who": "A",
+     "en": "That's great. Compared to last month?",
+     "ko": "좋네요. 지난달 대비로는요?"
+    },
+    {
+     "who": "B",
+     "en": "It's two percent lower compared to last month.",
+     "ko": "지난달 대비 2% 낮습니다."
+    }
+   ],
+   "pron": {
+    "key": "numbers",
+    "words": [
+     "thirteen",
+     "thirty",
+     "fifteen",
+     "fifty",
+     "percent"
+    ]
+   }
+  },
+  {
+   "id": "l20",
+   "stage": 3,
+   "title": "고객 클레임 대응",
+   "items": [
+    {
+     "e": "I'm sorry for the inconvenience.",
+     "k": "불편을 드려 죄송합니다.",
+     "s": "I'm sorry for the [inconvenience].",
+     "sk": "불편을 드려 죄송합니다."
+    },
+    {
+     "e": "Could you tell me more about ~?",
+     "k": "~에 대해 좀 더 말씀해 주시겠어요?",
+     "s": "Could you tell me more about the [problem]?",
+     "sk": "문제에 대해 좀 더 말씀해 주시겠어요?"
+    },
+    {
+     "e": "We'll look into it right away.",
+     "k": "바로 확인해 보겠습니다.",
+     "s": "We'll look into it right [away].",
+     "sk": "바로 확인해 보겠습니다."
+    },
+    {
+     "e": "We take this very seriously.",
+     "k": "이 문제를 매우 심각하게 받아들이고 있습니다.",
+     "s": "We take this very [seriously].",
+     "sk": "이 문제를 매우 심각하게 받아들이고 있습니다."
+    },
+    {
+     "e": "get back to you by ~",
+     "k": "~까지 다시 연락드리다",
+     "s": "I'll get back to you by [tomorrow].",
+     "sk": "내일까지 다시 연락드리겠습니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "The robot stopped three times during the shift.",
+     "ko": "근무 중에 로봇이 세 번 멈췄어요."
+    },
+    {
+     "who": "B",
+     "en": "I'm sorry for the inconvenience. Could you tell me more about it?",
+     "ko": "불편을 드려 죄송합니다. 좀 더 자세히 말씀해 주시겠어요?"
+    },
+    {
+     "who": "A",
+     "en": "It shows an error code every time.",
+     "ko": "매번 오류 코드가 떠요."
+    },
+    {
+     "who": "B",
+     "en": "We'll look into it right away and get back to you by tomorrow.",
+     "ko": "바로 확인해 보고 내일까지 다시 연락드리겠습니다."
+    }
+   ],
+   "pron": {
+    "key": "rl",
+    "words": [
+     "right",
+     "error",
+     "problem",
+     "really",
+     "tell"
+    ]
+   }
+  },
+  {
+   "id": "l21",
+   "stage": 3,
+   "title": "감사·점검 대응",
+   "items": [
+    {
+     "e": "Here's the documentation.",
+     "k": "관련 문서는 여기 있습니다.",
+     "s": "Here's the [documentation] for this process.",
+     "sk": "이 프로세스 관련 문서는 여기 있습니다."
+    },
+    {
+     "e": "We follow the standard procedure.",
+     "k": "표준 절차를 따릅니다.",
+     "s": "We follow the standard [procedure].",
+     "sk": "저희는 표준 절차를 따릅니다."
+    },
+    {
+     "e": "Let me double-check that.",
+     "k": "그 부분은 다시 확인해 보겠습니다.",
+     "s": "Let me [double-check] that.",
+     "sk": "그 부분은 다시 확인해 보겠습니다."
+    },
+    {
+     "e": "That's a fair point.",
+     "k": "타당한 지적입니다.",
+     "s": "That's a fair [point].",
+     "sk": "타당한 지적입니다."
+    },
+    {
+     "e": "We'll take corrective action.",
+     "k": "시정 조치를 하겠습니다.",
+     "s": "We'll take corrective [action].",
+     "sk": "시정 조치를 하겠습니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "How do you control changes to this process?",
+     "ko": "이 프로세스의 변경은 어떻게 관리하나요?"
+    },
+    {
+     "who": "B",
+     "en": "We follow the standard procedure. Here's the documentation.",
+     "ko": "표준 절차를 따릅니다. 관련 문서는 여기 있습니다."
+    },
+    {
+     "who": "A",
+     "en": "This record is missing a signature.",
+     "ko": "이 기록에 서명이 빠져 있네요."
+    },
+    {
+     "who": "B",
+     "en": "That's a fair point. We'll take corrective action.",
+     "ko": "타당한 지적입니다. 시정 조치를 하겠습니다."
+    }
+   ],
+   "pron": {
+    "key": "th",
+    "words": [
+     "that's",
+     "the",
+     "this",
+     "these",
+     "with"
+    ]
+   }
+  }
+ ],
+ "tracks": [
+  {
+   "id": "daily",
+   "title": "일상 회화",
+   "stages": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "biz",
+   "title": "비즈니스 회화",
+   "stages": [
+    2,
+    3
    ]
   }
- ]
+ ],
+ "pron": {
+  "th": {
+   "title": "TH 발음 (θ/ð)",
+   "tip": "혀끝을 윗니 끝에 살짝 대고 그 사이로 바람을 내보내요. 'ㅆ'나 'ㄷ'로 바꾸지 않기. think는 '씽크'가 아니라 혀를 살짝 문 θ 소리예요.",
+   "pairs": [
+    [
+     "think",
+     "sink"
+    ],
+    [
+     "three",
+     "tree"
+    ],
+    [
+     "thank",
+     "tank"
+    ],
+    [
+     "they",
+     "day"
+    ]
+   ]
+  },
+  "rl": {
+   "title": "R / L 구분",
+   "tip": "L은 혀끝을 윗잇몸에 붙였다 떼요. R은 혀끝이 어디에도 닿지 않게 살짝 뒤로 말고, 입술을 약간 둥글게 모아요.",
+   "pairs": [
+    [
+     "right",
+     "light"
+    ],
+    [
+     "read",
+     "lead"
+    ],
+    [
+     "rice",
+     "lice"
+    ],
+    [
+     "correct",
+     "collect"
+    ]
+   ]
+  },
+  "fp": {
+   "title": "F / P 구분",
+   "tip": "F는 윗니를 아랫입술에 가볍게 대고 바람을 길게 내보내요. P는 두 입술을 붙였다가 터뜨려요. coffee를 '커피'로 말하면 copy처럼 들려요.",
+   "pairs": [
+    [
+     "fan",
+     "pan"
+    ],
+    [
+     "coffee",
+     "copy"
+    ],
+    [
+     "full",
+     "pull"
+    ],
+    [
+     "fast",
+     "past"
+    ]
+   ]
+  },
+  "vb": {
+   "title": "V / B 구분",
+   "tip": "V는 F 입모양 그대로 목을 울려요. B처럼 두 입술을 붙이지 않아요. very를 '베리'로 말하면 berry가 돼요.",
+   "pairs": [
+    [
+     "very",
+     "berry"
+    ],
+    [
+     "vote",
+     "boat"
+    ],
+    [
+     "van",
+     "ban"
+    ],
+    [
+     "vest",
+     "best"
+    ]
+   ]
+  },
+  "iee": {
+   "title": "짧은 i / 긴 ee",
+   "tip": "ship의 i는 힘을 빼고 짧게, '이'와 '에' 사이 소리예요. sheep의 ee는 입꼬리를 옆으로 당기고 길게 말해요.",
+   "pairs": [
+    [
+     "ship",
+     "sheep"
+    ],
+    [
+     "live",
+     "leave"
+    ],
+    [
+     "it",
+     "eat"
+    ],
+    [
+     "sit",
+     "seat"
+    ]
+   ]
+  },
+  "final": {
+   "title": "끝소리 자음",
+   "tip": "단어 끝 자음 뒤에 '으'를 붙이지 않아요. check는 '체크'가 아니라 '첵', test는 '테스트'가 아니라 '테슽'에 가까워요. 끝 자음이 유성음(d, b, z)이면 앞 모음을 조금 길게.",
+   "pairs": [
+    [
+     "bed",
+     "bet"
+    ],
+    [
+     "cap",
+     "cab"
+    ],
+    [
+     "price",
+     "prize"
+    ],
+    [
+     "rice",
+     "rise"
+    ]
+   ]
+  },
+  "linking": {
+   "title": "연음 (이어 말하기)",
+   "tip": "자음으로 끝나는 단어 뒤에 모음이 오면 붙여서 한 단어처럼 말해요. Can I get a는 '캔 아이 겟 어'가 아니라 '캐나이 게러'에 가까워요."
+  },
+  "stress": {
+   "title": "단어 강세",
+   "tip": "대문자로 표시한 음절을 더 길고, 크고, 높게 말해요. 나머지 모음은 약하게 줄여요. 한국어처럼 모든 음절을 같은 세기로 말하면 알아듣기 어려워요."
+  },
+  "ed": {
+   "title": "-ed 끝소리",
+   "tip": "무성음 뒤에서는 /t/ (fixed = 픽스트), 유성음 뒤에서는 /d/ (called = 콜드), t·d 뒤에서만 /ɪd/ (tested = 테스티드). '-에드'로 읽지 않기."
+  },
+  "intonation": {
+   "title": "억양",
+   "tip": "Yes/No 질문은 끝을 올리고(↗), How/What 같은 Wh- 질문과 감탄문은 끝을 내려요(↘). 문장 전체를 한 톤으로 말하지 않기."
+  },
+  "numbers": {
+   "title": "숫자 -teen / -ty",
+   "tip": "-teen은 뒤에 강세를 두고 길게(thir-TEEN), -ty는 앞에 강세를 두고 짧게(THIR-ty) 말해요. 회의에서 수치를 말할 때 가장 많이 헷갈리는 부분이에요.",
+   "pairs": [
+    [
+     "thirteen",
+     "thirty"
+    ],
+    [
+     "fourteen",
+     "forty"
+    ],
+    [
+     "fifteen",
+     "fifty"
+    ],
+    [
+     "sixteen",
+     "sixty"
+    ]
+   ]
+  }
+ }
 }
