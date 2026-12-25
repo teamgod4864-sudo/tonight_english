@@ -1,5 +1,5 @@
 // 버전을 올리면 폰에 "새 버전이 나왔어요" 알림이 뜹니다. index.html의 APP_VERSION과 같이 올리세요.
-const VERSION = "1.2.0";
+const VERSION = "1.3.0";
 const CACHE = "tonight-english-" + VERSION;
 const SHELL = ["./", "index.html", "manifest.webmanifest", "curriculum/curriculum.json", "icons/icon-192.png", "icons/icon-512.png"];
 

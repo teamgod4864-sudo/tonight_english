@@ -1,7 +1,7 @@
 {
- "version": "1.1.0",
- "updated": "2026-12-17",
- "note": "트랙 분리(일상/비즈니스), 비즈니스 6레슨 추가, 레슨별 발음 포인트",
+ "version": "1.2.0",
+ "updated": "2026-12-25",
+ "note": "5단계 원자력 품질보증 실무 8레슨 추가",
  "stages": [
   {
    "title": "1단계 · 말문 다시 열기",
@@ -18,6 +18,10 @@
   {
    "title": "4단계 · 비즈니스 실전",
    "desc": "문제 보고, 설득, 프로세스 설명"
+  },
+  {
+   "title": "5단계 · 원자력 품질보증 실무",
+   "desc": "구매 시방, 공급자 감사, 추적성, 부적합, 용접 절차, 시험 입회, 상용품 품질검증"
   }
  ],
  "lessons": [
@@ -684,8 +688,8 @@
     },
     {
      "who": "B",
-     "en": "I'm in charge of quality control for our robot systems.",
-     "ko": "저희 로봇 시스템의 품질 관리를 담당하고 있습니다."
+     "en": "I'm in charge of quality control for our equipment.",
+     "ko": "저희 기기의 품질 관리를 담당하고 있습니다."
     },
     {
      "who": "A",
@@ -1466,6 +1470,558 @@
      "with"
     ]
    }
+  },
+  {
+   "id": "l22",
+   "stage": 4,
+   "title": "품질보증 업무 소개",
+   "items": [
+    {
+     "e": "I work in quality assurance for ~",
+     "k": "~의 품질보증 업무를 합니다",
+     "s": "I work in quality [assurance] for nuclear equipment.",
+     "sk": "원자력 기기 품질보증 업무를 합니다."
+    },
+    {
+     "e": "safety-related",
+     "k": "안전등급(안전 관련)",
+     "s": "This part is [safety-related].",
+     "sk": "이 부품은 안전등급입니다."
+    },
+    {
+     "e": "meet the requirements",
+     "k": "요구사항을 충족하다",
+     "s": "Every item must meet the [requirements].",
+     "sk": "모든 품목은 요구사항을 충족해야 합니다."
+    },
+    {
+     "e": "I'm responsible for reviewing ~",
+     "k": "~ 검토를 담당합니다",
+     "s": "I'm responsible for [reviewing] supplier documents.",
+     "sk": "저는 공급자 문서 검토를 담당합니다."
+    },
+    {
+     "e": "in accordance with ~",
+     "k": "~에 따라",
+     "s": "We work in [accordance] with the QA program.",
+     "sk": "저희는 품질보증 계획서에 따라 업무를 합니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "So what do you do at your company?",
+     "ko": "회사에서 어떤 일을 하세요?"
+    },
+    {
+     "who": "B",
+     "en": "I work in quality assurance for nuclear equipment.",
+     "ko": "원자력 기기 품질보증 업무를 합니다."
+    },
+    {
+     "who": "A",
+     "en": "What does that involve?",
+     "ko": "구체적으로 어떤 일이에요?"
+    },
+    {
+     "who": "B",
+     "en": "I review supplier documents and make sure every item meets the requirements.",
+     "ko": "공급자 문서를 검토하고 모든 품목이 요구사항을 충족하는지 확인합니다."
+    }
+   ],
+   "pron": {
+    "key": "stress",
+    "words": [
+     "as-SUR-ance",
+     "re-QUIRE-ments",
+     "NU-cle-ar",
+     "sup-PLI-er",
+     "DOC-u-ments"
+    ]
+   }
+  },
+  {
+   "id": "l23",
+   "stage": 4,
+   "title": "구매 시방서와 요구조건",
+   "items": [
+    {
+     "e": "purchase specification",
+     "k": "구매 시방서",
+     "s": "Please check the purchase [specification].",
+     "sk": "구매 시방서를 확인해 주세요."
+    },
+    {
+     "e": "The requirement applies to ~",
+     "k": "이 요구조건은 ~에 적용됩니다",
+     "s": "This requirement [applies] to all safety-related items.",
+     "sk": "이 요구조건은 모든 안전등급 품목에 적용됩니다."
+    },
+    {
+     "e": "must be submitted before ~",
+     "k": "~ 전에 제출되어야 합니다",
+     "s": "The test report must be [submitted] before shipment.",
+     "sk": "시험성적서는 출하 전에 제출되어야 합니다."
+    },
+    {
+     "e": "Could you confirm whether ~?",
+     "k": "~인지 확인해 주시겠어요?",
+     "s": "Could you [confirm] whether the material is compliant?",
+     "sk": "재료가 적합한지 확인해 주시겠어요?"
+    },
+    {
+     "e": "certified material test report",
+     "k": "재료 시험성적서(CMTR)",
+     "s": "We need the certified material test [report].",
+     "sk": "재료 시험성적서가 필요합니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "We received your purchase specification.",
+     "ko": "보내 주신 구매 시방서 받았습니다."
+    },
+    {
+     "who": "B",
+     "en": "Great. Please note that the test report must be submitted before shipment.",
+     "ko": "좋습니다. 시험성적서는 출하 전에 제출되어야 한다는 점 유의해 주세요."
+    },
+    {
+     "who": "A",
+     "en": "Does that apply to all items?",
+     "ko": "모든 품목에 해당되나요?"
+    },
+    {
+     "who": "B",
+     "en": "It applies to all safety-related items.",
+     "ko": "모든 안전등급 품목에 적용됩니다."
+    }
+   ],
+   "pron": {
+    "key": "final",
+    "words": [
+     "test",
+     "report",
+     "must",
+     "check",
+     "list"
+    ]
+   }
+  },
+  {
+   "id": "l24",
+   "stage": 4,
+   "title": "공급자 감사와 사전조사",
+   "items": [
+    {
+     "e": "supplier audit",
+     "k": "공급자 감사",
+     "s": "We have a supplier [audit] next month.",
+     "sk": "다음 달에 공급자 감사가 있습니다."
+    },
+    {
+     "e": "Can you walk us through ~?",
+     "k": "~를 설명해 주시겠어요?",
+     "s": "Can you walk us through your inspection [process]?",
+     "sk": "검사 절차를 설명해 주시겠어요?"
+    },
+    {
+     "e": "objective evidence",
+     "k": "객관적 증거",
+     "s": "Please show us the objective [evidence].",
+     "sk": "객관적 증거를 보여 주세요."
+    },
+    {
+     "e": "How do you control ~?",
+     "k": "~를 어떻게 관리하시나요?",
+     "s": "How do you control [nonconforming] items?",
+     "sk": "부적합 품목은 어떻게 관리하시나요?"
+    },
+    {
+     "e": "We'll issue a finding.",
+     "k": "지적사항을 발행하겠습니다.",
+     "s": "If it's missing, we'll issue a [finding].",
+     "sk": "누락되어 있으면 지적사항을 발행하겠습니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Welcome. Where would you like to start?",
+     "ko": "환영합니다. 어디서부터 시작할까요?"
+    },
+    {
+     "who": "B",
+     "en": "Can you walk us through your inspection process?",
+     "ko": "검사 절차를 설명해 주시겠어요?"
+    },
+    {
+     "who": "A",
+     "en": "Sure. Every part is checked twice.",
+     "ko": "네. 모든 부품을 두 번 검사합니다."
+    },
+    {
+     "who": "B",
+     "en": "Great. Please show us the objective evidence.",
+     "ko": "좋습니다. 객관적 증거를 보여 주세요."
+    }
+   ],
+   "pron": {
+    "key": "vb",
+    "words": [
+     "evidence",
+     "review",
+     "have",
+     "over",
+     "every"
+    ]
+   }
+  },
+  {
+   "id": "l25",
+   "stage": 4,
+   "title": "추적성과 원산지 확인",
+   "items": [
+    {
+     "e": "traceability",
+     "k": "추적성",
+     "s": "We need full [traceability] for this material.",
+     "sk": "이 재료는 완전한 추적성이 필요합니다."
+    },
+    {
+     "e": "heat number",
+     "k": "히트 번호(용해 번호)",
+     "s": "The heat [number] must match the report.",
+     "sk": "히트 번호가 성적서와 일치해야 합니다."
+    },
+    {
+     "e": "country of origin",
+     "k": "원산지",
+     "s": "Please confirm the country of [origin].",
+     "sk": "원산지를 확인해 주세요."
+    },
+    {
+     "e": "It doesn't match.",
+     "k": "일치하지 않습니다.",
+     "s": "The marking doesn't [match] the documents.",
+     "sk": "표시가 문서와 일치하지 않습니다."
+    },
+    {
+     "e": "Can you trace it back to ~?",
+     "k": "~까지 추적할 수 있나요?",
+     "s": "Can you trace it back to the [mill]?",
+     "sk": "제강소까지 추적할 수 있나요?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Here are the documents for the steel plates.",
+     "ko": "강판 관련 문서입니다."
+    },
+    {
+     "who": "B",
+     "en": "Thanks. Does the heat number match the report?",
+     "ko": "감사합니다. 히트 번호가 성적서와 일치하나요?"
+    },
+    {
+     "who": "A",
+     "en": "Yes, and it's marked on every plate.",
+     "ko": "네, 그리고 모든 강판에 표시되어 있어요."
+    },
+    {
+     "who": "B",
+     "en": "Good. Can you also confirm the country of origin?",
+     "ko": "좋습니다. 원산지도 확인해 주시겠어요?"
+    }
+   ],
+   "pron": {
+    "key": "rl",
+    "words": [
+     "traceability",
+     "report",
+     "origin",
+     "plate",
+     "really"
+    ]
+   }
+  },
+  {
+   "id": "l26",
+   "stage": 4,
+   "title": "부적합과 시정조치",
+   "items": [
+    {
+     "e": "nonconformance report",
+     "k": "부적합 보고서(NCR)",
+     "s": "We opened a [nonconformance] report.",
+     "sk": "부적합 보고서를 발행했습니다."
+    },
+    {
+     "e": "The disposition is ~",
+     "k": "처리 방안은 ~입니다",
+     "s": "The disposition is [rework].",
+     "sk": "처리 방안은 재작업입니다."
+    },
+    {
+     "e": "prevent recurrence",
+     "k": "재발을 방지하다",
+     "s": "We need to prevent [recurrence].",
+     "sk": "재발을 방지해야 합니다."
+    },
+    {
+     "e": "The item is on hold.",
+     "k": "해당 품목은 보류 상태입니다.",
+     "s": "The item is on [hold] until the review.",
+     "sk": "검토 전까지 해당 품목은 보류 상태입니다."
+    },
+    {
+     "e": "close out",
+     "k": "종결하다",
+     "s": "We'll close [out] the report next week.",
+     "sk": "다음 주에 보고서를 종결하겠습니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "What happened with the valve body?",
+     "ko": "밸브 몸체는 어떻게 됐어요?"
+    },
+    {
+     "who": "B",
+     "en": "We found a dimension issue, so we opened a nonconformance report.",
+     "ko": "치수 문제가 발견돼서 부적합 보고서를 발행했습니다."
+    },
+    {
+     "who": "A",
+     "en": "What's the disposition?",
+     "ko": "처리 방안은요?"
+    },
+    {
+     "who": "B",
+     "en": "Rework. The item is on hold until the review.",
+     "ko": "재작업입니다. 검토 전까지 해당 품목은 보류 상태입니다."
+    }
+   ],
+   "pron": {
+    "key": "ed",
+    "words": [
+     "opened",
+     "reworked",
+     "repaired",
+     "closed",
+     "reviewed"
+    ]
+   }
+  },
+  {
+   "id": "l27",
+   "stage": 4,
+   "title": "용접 절차와 자격 인정",
+   "items": [
+    {
+     "e": "welding procedure",
+     "k": "용접 절차(WPS)",
+     "s": "Which welding [procedure] did you use?",
+     "sk": "어떤 용접 절차를 사용하셨나요?"
+    },
+    {
+     "e": "be qualified for ~",
+     "k": "~에 대한 자격이 있다",
+     "s": "Is the welder [qualified] for this joint?",
+     "sk": "용접사가 이 이음부에 자격이 있나요?"
+    },
+    {
+     "e": "supported by ~",
+     "k": "~로 뒷받침되다",
+     "s": "This procedure is supported by a valid [record].",
+     "sk": "이 절차는 유효한 기록(PQR)으로 뒷받침됩니다."
+    },
+    {
+     "e": "within the range",
+     "k": "범위 내에 있는",
+     "s": "The thickness is within the qualified [range].",
+     "sk": "두께가 인정 범위 내에 있습니다."
+    },
+    {
+     "e": "We need to requalify ~",
+     "k": "~를 재인정해야 합니다",
+     "s": "We need to requalify the [procedure].",
+     "sk": "절차를 재인정해야 합니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Here's the welding procedure for this joint.",
+     "ko": "이 이음부의 용접 절차입니다."
+    },
+    {
+     "who": "B",
+     "en": "Is it supported by a valid qualification record?",
+     "ko": "유효한 인정 기록으로 뒷받침되나요?"
+    },
+    {
+     "who": "A",
+     "en": "Yes, but the thickness is a bit higher this time.",
+     "ko": "네, 그런데 이번엔 두께가 조금 더 두꺼워요."
+    },
+    {
+     "who": "B",
+     "en": "Then we need to check if it's within the qualified range.",
+     "ko": "그럼 인정 범위 내인지 확인해야 합니다."
+    }
+   ],
+   "pron": {
+    "key": "fp",
+    "words": [
+     "qualified",
+     "for",
+     "if",
+     "before",
+     "fit"
+    ]
+   }
+  },
+  {
+   "id": "l28",
+   "stage": 4,
+   "title": "시험 입회와 보류점",
+   "items": [
+    {
+     "e": "witness the test",
+     "k": "시험에 입회하다",
+     "s": "We'd like to [witness] the test.",
+     "sk": "시험에 입회하고 싶습니다."
+    },
+    {
+     "e": "hold point",
+     "k": "보류점(Hold point)",
+     "s": "This step is a hold [point].",
+     "sk": "이 단계는 보류점입니다."
+    },
+    {
+     "e": "The test is scheduled for ~",
+     "k": "시험은 ~로 예정되어 있습니다",
+     "s": "The test is [scheduled] for next Tuesday.",
+     "sk": "시험은 다음 주 화요일로 예정되어 있습니다."
+    },
+    {
+     "e": "meet the acceptance criteria",
+     "k": "합격 기준을 만족하다",
+     "s": "All results met the acceptance [criteria].",
+     "sk": "모든 결과가 합격 기준을 만족했습니다."
+    },
+    {
+     "e": "Please notify us in advance.",
+     "k": "미리 알려 주세요.",
+     "s": "Please notify us in [advance].",
+     "sk": "미리 알려 주세요."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "The seismic test is scheduled for next Tuesday.",
+     "ko": "내진 시험은 다음 주 화요일로 예정되어 있습니다."
+    },
+    {
+     "who": "B",
+     "en": "Thanks. This step is a hold point, so we'd like to witness the test.",
+     "ko": "감사합니다. 이 단계는 보류점이라 시험에 입회하고 싶습니다."
+    },
+    {
+     "who": "A",
+     "en": "No problem. We'll send the procedure today.",
+     "ko": "문제없습니다. 오늘 절차서를 보내 드릴게요."
+    },
+    {
+     "who": "B",
+     "en": "Great. Please notify us in advance if anything changes.",
+     "ko": "좋습니다. 변경 사항이 있으면 미리 알려 주세요."
+    }
+   ],
+   "pron": {
+    "key": "iee",
+    "words": [
+     "witness",
+     "need",
+     "it",
+     "week",
+     "this"
+    ]
+   }
+  },
+  {
+   "id": "l29",
+   "stage": 4,
+   "title": "상용품 품질검증과 구매 승인",
+   "items": [
+    {
+     "e": "commercial grade item",
+     "k": "상용품(상업등급 품목)",
+     "s": "This is a commercial grade [item].",
+     "sk": "이것은 상용품입니다."
+    },
+    {
+     "e": "critical characteristics",
+     "k": "핵심 특성",
+     "s": "We identified the critical [characteristics].",
+     "sk": "핵심 특성을 식별했습니다."
+    },
+    {
+     "e": "acceptance method",
+     "k": "인수 방법",
+     "s": "Which acceptance [method] will you use?",
+     "sk": "어떤 인수 방법을 사용하실 건가요?"
+    },
+    {
+     "e": "It's approved for use.",
+     "k": "사용 승인되었습니다.",
+     "s": "The module is approved for [use].",
+     "sk": "이 모듈은 사용 승인되었습니다."
+    },
+    {
+     "e": "pending approval",
+     "k": "승인 대기 중",
+     "s": "The purchase is still pending [approval].",
+     "sk": "구매는 아직 승인 대기 중입니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Can we use this commercial grade item in a safety system?",
+     "ko": "이 상용품을 안전 계통에 써도 되나요?"
+    },
+    {
+     "who": "B",
+     "en": "Only after dedication. We need to identify the critical characteristics first.",
+     "ko": "품질검증(dedication) 후에만 가능합니다. 먼저 핵심 특성을 식별해야 해요."
+    },
+    {
+     "who": "A",
+     "en": "How will you verify them?",
+     "ko": "어떻게 검증하실 건가요?"
+    },
+    {
+     "who": "B",
+     "en": "We'll use testing and a source inspection as the acceptance methods.",
+     "ko": "시험과 공급자 현장 검사를 인수 방법으로 사용할 겁니다."
+    }
+   ],
+   "pron": {
+    "key": "th",
+    "words": [
+     "the",
+     "with",
+     "then",
+     "these",
+     "both"
+    ]
+   }
   }
  ],
  "tracks": [
@@ -1482,7 +2038,8 @@
    "title": "비즈니스 회화",
    "stages": [
     2,
-    3
+    3,
+    4
    ]
   }
  ],

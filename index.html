@@ -15,6 +15,7 @@
 <style>
 :root{color-scheme:dark;--bg:#16133a;--deep:#0f0d2a;--card:#221e4d;--card2:#2c2760;--ink:#f6f1e7;--muted:#bdb6dd;--line:#3a3478;--acc:#ff8a5c;--ok:#7fd8c3;--bad:#ff6b7a;--moon:#fbe9b7}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
 .en{font-family:Outfit,"Noto Sans KR",system-ui,sans-serif}
@@ -158,6 +159,8 @@ textarea{width:100%;min-height:90px;font:14px/1.4 monospace;border-radius:12px;b
 .fix{border-top:1px solid var(--line);padding:10px 0 4px;display:flex;gap:10px;align-items:flex-start}
 .fix .txt{flex:1;font-size:14px}
 .fix .txt b{font-family:Outfit;font-size:18px;color:var(--acc);display:block}
+.wres{margin-top:4px;font-size:13px;color:var(--muted)}
+.fix .spk{width:40px;height:40px}
 .fbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .fbtns button{padding:0 14px;min-height:44px;border-radius:12px;background:var(--card2);font-size:14px}
 .fbtns button.rec{background:var(--bad);color:#2b0a12;font-weight:700}
@@ -175,7 +178,7 @@ textarea{width:100%;min-height:90px;font:14px/1.4 monospace;border-radius:12px;b
 <div id="sheet"></div>
 <script>
 {
-const APP_VERSION="1.2.0";
+const APP_VERSION="1.3.0";
 let CUR={},STAGES=[],L=[],TRACKS=[],PRON={};
 const ITEMS={};
 const INT=[0,1,3,7,14,30];
@@ -250,15 +253,24 @@ function bindSound(){document.querySelectorAll(".snd").forEach(b=>b.onclick=()=>
 let voice=null;
 function pickVoice(){try{const vs=speechSynthesis.getVoices().filter(v=>/^en[-_]US/i.test(v.lang));voice=vs.find(v=>/Google/i.test(v.name))||vs[0]||null}catch(e){}}
 try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
+let curUtt=null,micFreeAt=0;
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
 function speakP(text,rate){
  return new Promise(res=>{
-  try{const u=new SpeechSynthesisUtterance(text);u.lang="en-US";if(voice)u.voice=voice;u.rate=rate||S.rate;
-   u.onend=res;u.onerror=res;speechSynthesis.cancel();speechSynthesis.speak(u);setTimeout(res,9000)}catch(e){res()}
+  try{
+   const ss=window.speechSynthesis;if(ss.speaking||ss.pending)ss.cancel();
+   const u=new SpeechSynthesisUtterance(text);u.lang="en-US";if(voice)u.voice=voice;u.rate=rate||S.rate;
+   let done=false;const fin=()=>{if(done)return;done=true;if(curUtt===u)curUtt=null;res()};
+   u.onend=fin;u.onerror=fin;curUtt=u; // 참조를 잡아 두지 않으면 안드로이드 Chrome에서 소리가 중간에 끊겨요
+   setTimeout(()=>ss.speak(u),60);
+   setTimeout(fin,Math.max(4000,text.length*180/(rate||S.rate)));
+  }catch(e){res()}
  });
 }
-function speak(text,btn,rate){
- Mic.stop();
+async function speak(text,btn,rate){
+ const wasLive=Mic.live;Mic.stop();
  if(btn){btn.classList.add("on");setTimeout(()=>btn.classList.remove("on"),1500)}
+ const gap=Math.max(wasLive?400:0,micFreeAt-Date.now());if(gap>0)await wait(gap); // 마이크가 오디오를 놓을 때까지 잠깐 대기
  return speakP(text,rate);
 }
 
@@ -323,19 +335,25 @@ const weakDue=()=>{const t=today();return Object.keys(S.weak).filter(w=>S.weak[w
 function avgPs(days){let s=0,n=0;for(let i=0;i<days;i++){const o=S.ps[addDays(today(),-i)];if(o){s+=o.s;n+=o.n}}return n?Math.round(s/n):null}
 
 /* 내 목소리 녹음 → 원어민과 번갈아 듣기 */
-let recState=null;
+let recState=null,lastRec=null,mineAu=null;
+function playMine(done){if(!lastRec){done&&done();return}if(mineAu){mineAu.pause()}mineAu=new Audio(lastRec);mineAu.onended=()=>done&&done();mineAu.play().catch(()=>done&&done())}
 async function recordCompare(target,btn){
  if(recState){recState.stop();return}
  if(!navigator.mediaDevices||!window.MediaRecorder){btn.textContent="이 브라우저는 녹음을 지원하지 않아요";return}
  Mic.stop();
  try{
-  const stream=await navigator.mediaDevices.getUserMedia({audio:true});
+  // 통화용 음성 처리(에코 제거 등)를 끄면 안드로이드가 통화 모드로 바뀌지 않아 원어민 소리가 끊기지 않아요
+  const stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
   const mr=new MediaRecorder(stream),chunks=[];
   mr.ondataavailable=e=>chunks.push(e.data);
-  mr.onstop=async()=>{stream.getTracks().forEach(t=>t.stop());recState=null;btn.classList.remove("rec");btn.textContent="재생 중: 원어민 → 나";
-   const url=URL.createObjectURL(new Blob(chunks,{type:mr.mimeType||"audio/webm"}));
+  mr.onstop=async()=>{stream.getTracks().forEach(t=>t.stop());micFreeAt=Date.now()+700;recState=null;btn.classList.remove("rec");btn.textContent="재생 중: 원어민 → 나";
+   if(lastRec)URL.revokeObjectURL(lastRec);
+   lastRec=URL.createObjectURL(new Blob(chunks,{type:mr.mimeType||"audio/webm"}));
+   await wait(700);
    await speakP(target,S.rate);
-   const au=new Audio(url);au.onended=()=>{btn.textContent="내 목소리 녹음해서 비교";URL.revokeObjectURL(url)};au.play().catch(()=>{btn.textContent="내 목소리 녹음해서 비교"})};
+   await wait(250);
+   const mine=$("#recmine");if(mine)mine.hidden=false;
+   playMine(()=>{btn.textContent="다시 녹음해서 비교"});};
   mr.start();btn.classList.add("rec");btn.textContent="녹음 중… 다 말했으면 누르기";
   const tm=setTimeout(()=>mr.state==="recording"&&mr.stop(),8000);
   recState={stop(){clearTimeout(tm);if(mr.state==="recording")mr.stop()}};
@@ -485,7 +503,7 @@ function targetOf(ex){
 }
 const passLine=ex=>ex.t==="repeat"||ex.t==="drill"||ex.t==="weak"?.75:.6;
 function renderEx(){
- const ex=R.ex[R.i];R.answered=false;R.ok=false;R.sel=null;R.order=[];R.tries=0;
+ const ex=R.ex[R.i];R.answered=false;R.ok=false;R.sel=null;R.order=[];R.tries=0;R.hist=[];if(lastRec){URL.revokeObjectURL(lastRec);lastRec=null}
  const pct=Math.round(R.i/R.ex.length*100);
  let body="";
  if(ex.t==="label")body=`<div class="end" style="padding-top:60px"><p class="kind">${R.i?"이어서":"시작"}</p><h1 style="margin-top:6px">${esc(ex.txt)}</h1><p style="color:var(--muted)">${esc(ex.sub)}</p></div>`;
@@ -515,14 +533,13 @@ function micBlock(){return `<div class="mic"><button class="micbtn" id="micbtn" 
  <div class="alt"><button class="link" id="typeto">말 대신 입력하기</button></div>
  <div class="typebox" id="typebox" hidden><input id="typed" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="영어로 입력"><button id="typeok">확인</button></div>`}
 function bindMic(ex){
- $("#micbtn").onclick=()=>{if(R.answered)return;if(Mic.live)Mic.stop();else{$("#fbk").hidden=true;Mic.start((t,f,a)=>onSpeech(t,f,a,ex))}};
+ $("#micbtn").onclick=()=>{if(R.answered&&ex.t==="dialog")return;if(Mic.live)Mic.stop();else{$("#fbk").hidden=true;Mic.start((t,f,a)=>onSpeech(t,f,a,ex))}};
  $("#typeto").onclick=()=>{Mic.stop();$("#typebox").hidden=false;$("#typed").focus()};
  const go=()=>{const v=$("#typed").value.trim();if(v)judge([{t:v,c:0}],ex,true)};
  $("#typeok").onclick=go;$("#typed").onkeydown=e=>{if(e.key==="Enter")go()};
  Mic.ui();
 }
 function onSpeech(text,isFinal,alts,ex){
- if(R.answered)return;
  const h=$("#heard");if(h)h.textContent=text;
  if(isFinal)judge(alts,ex,false);
 }
@@ -530,15 +547,18 @@ function feedbackHTML(ev,target,typed){
  const fixes=ev.miss.filter((w,i,a)=>a.indexOf(w)===i&&!STOP.has(w)).slice(0,3);
  return `<div class="sc"><b class="pop ${ev.pts<60?"lo":""}">${ev.pts}</b><span>${grade(ev.pts)}<small>단어 일치 ${Math.round(ev.r*100)}%${ev.conf!=null?` · 인식 확신도 ${Math.round(ev.conf*100)}%`:""}</small></span></div>
  <div class="wds">${ev.words.map((w,i)=>`<span class="${ev.hit[i]?"w-ok":"w-miss"}">${esc(w)}</span>`).join(" ")}</div>
- ${fixes.map(w=>`<div class="fix"><div class="txt"><b>${esc(w)}</b>${tipsFor(w).map(esc).join("<br>")}</div><button class="spk" data-say="${esc(w)}" data-rate="0.7" aria-label="${esc(w)} 천천히 듣기">${ICON.spk}</button></div>`).join("")}
+ ${R.hist.length>1?`<p class="said" style="margin-top:4px">시도 기록: ${R.hist.join(" → ")} (최고 ${Math.max(...R.hist)}점)</p>`:""}
+ ${fixes.map(w=>`<div class="fix"><div class="txt"><b>${esc(w)}</b>${tipsFor(w).map(esc).join("<br>")}<div class="wres" data-w="${esc(w)}"></div></div><button class="spk" data-say="${esc(w)}" data-rate="0.7" aria-label="${esc(w)} 천천히 듣기">${ICON.spk}</button><button class="spk wmic" data-w="${esc(w)}" aria-label="${esc(w)} 단어만 연습">${ICON.mic}</button></div>`).join("")}
+ ${fixes.length?`<p class="note" style="margin-top:6px">마이크 버튼으로 안 되는 단어만 따로 여러 번 연습할 수 있어요.</p>`:""}
  ${!fixes.length&&ev.pts<90?`<div class="fix"><div class="txt">단어는 모두 전달됐어요. 원어민 음성과 리듬, 강세를 비교해 보세요.</div></div>`:""}
- <div class="fbtns"><button id="slow">원어민 천천히 듣기</button>${navigator.mediaDevices&&window.MediaRecorder?`<button id="rec">내 목소리 녹음해서 비교</button>`:""}</div>
+ <div class="fbtns"><button id="slow">원어민 천천히 듣기</button>${navigator.mediaDevices&&window.MediaRecorder?`<button id="rec">${lastRec?"다시 녹음해서 비교":"내 목소리 녹음해서 비교"}</button><button id="recmine" ${lastRec?"":"hidden"}>내 녹음 다시 듣기</button>`:""}</div>
  ${ev.said&&!typed?`<p class="said">인식된 문장: "${esc(ev.said)}"</p>`:""}`;
 }
 function judge(alts,ex,typed){
  const target=targetOf(ex);const ev=evalSpeech(alts,target);
  const ok=ev.r>=passLine(ex);
- R.tries=(R.tries||0)+1;
+ const again=R.answered&&ex.t!=="dialog";
+ R.tries=(R.tries||0)+1;if(!typed)R.hist.push(ev.pts);
  if(!typed){R.pts.push(ev.pts);logScore(ev.pts)}
  const hitWords=ev.words.filter((w,i)=>ev.hit[i]);
  weakHit(hitWords);
@@ -549,16 +569,31 @@ function judge(alts,ex,typed){
   fb.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>speak(b.dataset.say,b,0.7));
   $("#slow").onclick=()=>speak(target,null,0.75);
   const rb=$("#rec");if(rb)rb.onclick=()=>recordCompare(target,rb);
+  const mb=$("#recmine");if(mb)mb.onclick=()=>playMine();
+  fb.querySelectorAll(".wmic").forEach(b=>b.onclick=()=>wordPractice(b.dataset.w,b));
   $("#heard").textContent="";}
+ if(again){(ok?sfx.ok:sfx.bad)();const st=$("#micstate");if(st)st.textContent=ok?"통과! 더 연습하려면 마이크를 다시 누르세요.":"교정 포인트를 보고 다시 말해 보세요.";return}
  if(ex.t==="dialog"){
   if(ok){sfx.ok();ex.done[ex.pos]=true;ex.pos++;renderDialog(ex);
    if(ex.pos>=ex.lines.length){R.answered=true;R.ok=true;setDock("result")}else setDock("speak")}
   else{sfx.bad();const st=$("#micstate");if(st)st.textContent="주황색 단어를 살려서 다시 말해 보세요. 마이크를 누르면 다시 들어요.";setDock("speak")}
   return;
  }
- if(ok){R.answered=true;R.ok=true;Mic.stop();mark(ex.id,true,ex.rev);sfx.ok();setDock("result",false,ev.pts)}
+ if(ok){R.answered=true;R.ok=true;Mic.stop();mark(ex.id,true,ex.rev);sfx.ok();setDock("result",false,ev.pts);const st=$("#micstate");if(st)st.textContent="통과! 더 연습하려면 마이크를 다시 누르세요."}
  else{sfx.bad();const st=$("#micstate");if(st)st.textContent="교정 포인트를 보고 다시 말해 보세요. 마이크를 누르면 다시 들어요.";
   if(R.tries>=3)mark(ex.id,false,ex.rev);setDock("speak")}
+}
+function wordPractice(w,btn){
+ const out=btn.closest(".fix").querySelector(".wres");let n=+(out.dataset.n||0);
+ document.querySelectorAll(".wmic").forEach(b=>b.classList.remove("on"));
+ btn.classList.add("on");out.textContent="듣고 있어요… \""+w+"\" 한 단어만 말해 보세요";
+ const ok=Mic.start((t,fin,alts)=>{if(!fin){out.textContent="들리는 중: "+t;return}
+  btn.classList.remove("on");n++;out.dataset.n=n;
+  const hit=alts.some(a=>norm(a.t).includes(w));
+  if(hit){sfx.ok();weakHit([w]);out.innerHTML='<span class="w-ok">'+n+'번째 시도 · 잘 들렸어요</span>'}
+  else{sfx.bad();out.innerHTML='<span class="w-miss">'+n+'번째 시도 · "'+esc(alts[0].t)+'"(으)로 들렸어요</span> · 팁을 보고 다시 눌러 보세요'}
+  save()});
+ if(!ok){btn.classList.remove("on");out.textContent="이 화면에서는 음성인식을 쓸 수 없어요."}
 }
 function renderDialog(ex){
  const box=$("#dlg");if(!box)return;
