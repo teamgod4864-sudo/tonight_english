@@ -1,7 +1,7 @@
 {
- "version": "1.3.0",
+ "version": "2.1.0",
  "updated": "2026-12-25",
- "note": "단어 트랙 신설(10레슨), 회화 5레슨 추가, 3트랙 1:1:1",
+ "note": "트랙별 30레슨(총 90). 쉬운 표현을 원어민 빈출 표현으로 교체",
  "stages": [
   {
    "title": "1단계 · 말문 다시 열기",
@@ -30,6 +30,22 @@
   {
    "title": "단어 2단계 · 의견과 설명에 쓰는 어휘",
    "desc": "의견, 원인과 결과, 비교, 문제 해결, 계획"
+  },
+  {
+   "title": "회화 3단계 · 생각과 경험 나누기",
+   "desc": "경험, 의견, 조언, 계획, 가정, 추억"
+  },
+  {
+   "title": "6단계 · 로봇시스템 프로젝트와 표준공정",
+   "desc": "요구사항, 설계 검토 게이트, 설계 변경, 장납기 구매, FAT, 현장 인수"
+  },
+  {
+   "title": "단어 3단계 · 업무와 뉴스에 자주 나오는 어휘",
+   "desc": "업무 동사·명사, 품질·안전, 추세, 일정, 협상"
+  },
+  {
+   "title": "단어 4단계 · 뉘앙스를 살리는 어휘",
+   "desc": "정도·성격·판단 형용사, 강조 부사, 구동사, 헷갈리는 단어"
   }
  ],
  "lessons": [
@@ -997,6 +1013,419 @@
    }
   },
   {
+   "id": "l45",
+   "stage": 1,
+   "title": "날씨와 계절",
+   "items": [
+    {
+     "e": "It's freezing.",
+     "k": "너무 추워.",
+     "s": "It's [freezing] outside.",
+     "sk": "밖이 엄청 추워."
+    },
+    {
+     "e": "It's supposed to ~",
+     "k": "~할 거래",
+     "s": "It's supposed to [rain] tomorrow.",
+     "sk": "내일 비 온대."
+    },
+    {
+     "e": "I can't stand ~",
+     "k": "~를 못 참겠어",
+     "s": "I can't [stand] the heat.",
+     "sk": "더위를 못 참겠어."
+    },
+    {
+     "e": "perfect weather for ~",
+     "k": "~하기 딱 좋은 날씨",
+     "s": "It's perfect weather for a [hike].",
+     "sk": "하이킹하기 딱 좋은 날씨야."
+    },
+    {
+     "e": "bundle up",
+     "k": "옷을 껴입다",
+     "s": "[Bundle] up, it's cold.",
+     "sk": "따뜻하게 껴입어, 추워."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "It's freezing today!",
+     "ko": "오늘 엄청 춥다!"
+    },
+    {
+     "who": "B",
+     "en": "I know. It's supposed to snow tonight.",
+     "ko": "그러게. 오늘 밤에 눈 온대."
+    },
+    {
+     "who": "A",
+     "en": "Are you still going hiking this weekend?",
+     "ko": "이번 주말에 그래도 하이킹 가?"
+    },
+    {
+     "who": "B",
+     "en": "Yes, I'll just bundle up. The view will be perfect.",
+     "ko": "응, 껴입고 가지 뭐. 경치 끝내줄 거야."
+    }
+   ],
+   "pron": {
+    "key": "fp",
+    "words": [
+     "freezing",
+     "perfect",
+     "for",
+     "forecast",
+     "fine"
+    ]
+   }
+  },
+  {
+   "id": "l46",
+   "stage": 1,
+   "title": "집과 이웃",
+   "items": [
+    {
+     "e": "I just moved in.",
+     "k": "막 이사 왔어요.",
+     "s": "I just moved [in] last week.",
+     "sk": "지난주에 막 이사 왔어요."
+    },
+    {
+     "e": "The neighbors are noisy.",
+     "k": "이웃이 시끄러워.",
+     "s": "The neighbors are a bit [noisy].",
+     "sk": "이웃이 좀 시끄러워."
+    },
+    {
+     "e": "take out the trash",
+     "k": "쓰레기를 버리다",
+     "s": "Can you take out the [trash]?",
+     "sk": "쓰레기 좀 버려 줄래?"
+    },
+    {
+     "e": "~ is leaking.",
+     "k": "~가 새요",
+     "s": "The kitchen sink is [leaking].",
+     "sk": "부엌 싱크대가 새요."
+    },
+    {
+     "e": "call someone to fix it",
+     "k": "고칠 사람을 부르다",
+     "s": "I'll call someone to [fix] it.",
+     "sk": "수리할 사람 부를게."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Hi, I live next door.",
+     "ko": "안녕하세요, 옆집 살아요."
+    },
+    {
+     "who": "B",
+     "en": "Nice to meet you. I just moved in last week.",
+     "ko": "반가워요. 지난주에 막 이사 왔어요."
+    },
+    {
+     "who": "A",
+     "en": "Welcome! Let me know if you need anything.",
+     "ko": "환영해요! 필요한 거 있으면 말해요."
+    },
+    {
+     "who": "B",
+     "en": "Thanks. Actually, my sink is leaking. Do you know who I can call?",
+     "ko": "고마워요. 실은 싱크대가 새는데, 어디 연락하면 될까요?"
+    }
+   ],
+   "pron": {
+    "key": "iee",
+    "words": [
+     "it",
+     "sink",
+     "leaking",
+     "week",
+     "need"
+    ]
+   }
+  },
+  {
+   "id": "l47",
+   "stage": 1,
+   "title": "음식과 맛",
+   "items": [
+    {
+     "e": "It's a bit too salty.",
+     "k": "좀 짜요.",
+     "s": "It's a bit too [salty].",
+     "sk": "좀 짜네."
+    },
+    {
+     "e": "I'm craving ~",
+     "k": "~가 당겨",
+     "s": "I'm [craving] something spicy.",
+     "sk": "매운 게 당겨."
+    },
+    {
+     "e": "my go-to place",
+     "k": "내 단골집",
+     "s": "This is my [go-to] place.",
+     "sk": "여기가 내 단골집이야."
+    },
+    {
+     "e": "Do you have any recommendations?",
+     "k": "추천해 줄 만한 거 있어요?",
+     "s": "Do you have any [recommendations]?",
+     "sk": "추천 메뉴 있어요?"
+    },
+    {
+     "e": "I'm full.",
+     "k": "배불러.",
+     "s": "I'm so [full].",
+     "sk": "너무 배불러."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "I'm craving something spicy.",
+     "ko": "매운 게 당긴다."
+    },
+    {
+     "who": "B",
+     "en": "Let's go to my go-to place. Their noodles are great.",
+     "ko": "내 단골집 가자. 거기 면 요리 최고야."
+    },
+    {
+     "who": "A",
+     "en": "Sounds good. Is it too spicy?",
+     "ko": "좋아. 너무 맵진 않아?"
+    },
+    {
+     "who": "B",
+     "en": "A little, but you can ask them to make it mild.",
+     "ko": "좀 매운데, 순하게 해 달라고 하면 돼."
+    }
+   ],
+   "pron": {
+    "key": "rl",
+    "words": [
+     "salty",
+     "really",
+     "full",
+     "place",
+     "craving"
+    ]
+   }
+  },
+  {
+   "id": "l48",
+   "stage": 1,
+   "title": "늦을 때와 사과",
+   "items": [
+    {
+     "e": "I'm running late.",
+     "k": "좀 늦을 것 같아.",
+     "s": "Sorry, I'm running [late].",
+     "sk": "미안, 좀 늦을 것 같아."
+    },
+    {
+     "e": "I'll be there in ~",
+     "k": "~ 후에 도착해",
+     "s": "I'll be there in ten [minutes].",
+     "sk": "10분 후에 도착해."
+    },
+    {
+     "e": "My bad.",
+     "k": "내 잘못이야.",
+     "s": "My [bad], I forgot.",
+     "sk": "내 잘못이야, 깜빡했어."
+    },
+    {
+     "e": "Can I take a rain check?",
+     "k": "다음으로 미뤄도 될까?",
+     "s": "Can I take a rain [check]?",
+     "sk": "다음으로 미뤄도 될까?"
+    },
+    {
+     "e": "I owe you one.",
+     "k": "신세 졌어.",
+     "s": "Thanks, I [owe] you one.",
+     "sk": "고마워, 신세 졌어."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Where are you? The movie starts soon.",
+     "ko": "어디야? 영화 곧 시작해."
+    },
+    {
+     "who": "B",
+     "en": "Sorry, I'm running late. I'll be there in ten minutes.",
+     "ko": "미안, 좀 늦어. 10분 후에 도착해."
+    },
+    {
+     "who": "A",
+     "en": "Okay, I'll buy the tickets.",
+     "ko": "알았어, 표 살게."
+    },
+    {
+     "who": "B",
+     "en": "Thanks, I owe you one.",
+     "ko": "고마워, 신세 졌다."
+    }
+   ],
+   "pron": {
+    "key": "linking",
+    "words": [
+     "I'm running late",
+     "I'll be there in ten",
+     "I owe you one",
+     "Can I take a rain check?"
+    ]
+   }
+  },
+  {
+   "id": "l49",
+   "stage": 1,
+   "title": "은행과 우체국",
+   "items": [
+    {
+     "e": "I'd like to open an account.",
+     "k": "계좌를 개설하고 싶어요.",
+     "s": "I'd like to open an [account].",
+     "sk": "계좌를 개설하고 싶어요."
+    },
+    {
+     "e": "send a package",
+     "k": "소포를 보내다",
+     "s": "I'd like to send this [package] to Korea.",
+     "sk": "이 소포를 한국으로 보내고 싶어요."
+    },
+    {
+     "e": "How long will it take?",
+     "k": "얼마나 걸려요?",
+     "s": "How [long] will it take?",
+     "sk": "얼마나 걸려요?"
+    },
+    {
+     "e": "fill out this form",
+     "k": "이 양식을 작성하다",
+     "s": "Please fill out this [form].",
+     "sk": "이 양식을 작성해 주세요."
+    },
+    {
+     "e": "Is there a fee?",
+     "k": "수수료가 있나요?",
+     "s": "Is there a [fee] for that?",
+     "sk": "그거 수수료 있나요?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Next, please. How can I help you?",
+     "ko": "다음 분. 무엇을 도와드릴까요?"
+    },
+    {
+     "who": "B",
+     "en": "I'd like to send this package to Korea.",
+     "ko": "이 소포를 한국으로 보내고 싶어요."
+    },
+    {
+     "who": "A",
+     "en": "Sure. Please fill out this form.",
+     "ko": "네. 이 양식을 작성해 주세요."
+    },
+    {
+     "who": "B",
+     "en": "How long will it take, and is there a fee?",
+     "ko": "얼마나 걸리고, 수수료가 있나요?"
+    }
+   ],
+   "pron": {
+    "key": "fp",
+    "words": [
+     "fee",
+     "form",
+     "fill",
+     "for",
+     "fast"
+    ]
+   }
+  },
+  {
+   "id": "l50",
+   "stage": 1,
+   "title": "사람 묘사와 옛 친구",
+   "items": [
+    {
+     "e": "look just like ~",
+     "k": "~랑 똑 닮다",
+     "s": "She looks just like her [mom].",
+     "sk": "엄마랑 똑 닮았어."
+    },
+    {
+     "e": "easygoing",
+     "k": "무난한, 느긋한",
+     "s": "He's really [easygoing].",
+     "sk": "그 사람 진짜 무난해."
+    },
+    {
+     "e": "We grew up together.",
+     "k": "같이 자랐어.",
+     "s": "We grew [up] together.",
+     "sk": "우린 같이 자랐어."
+    },
+    {
+     "e": "We lost touch.",
+     "k": "연락이 끊겼어.",
+     "s": "We lost [touch] after college.",
+     "sk": "대학 이후로 연락이 끊겼어."
+    },
+    {
+     "e": "catch up",
+     "k": "밀린 얘기를 나누다",
+     "s": "Let's [catch] up over coffee.",
+     "sk": "커피 마시면서 밀린 얘기하자."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Who's that in the photo?",
+     "ko": "사진 속 저 사람 누구야?"
+    },
+    {
+     "who": "B",
+     "en": "That's my old friend. We grew up together.",
+     "ko": "오랜 친구야. 같이 자랐어."
+    },
+    {
+     "who": "A",
+     "en": "Do you still keep in touch?",
+     "ko": "아직 연락해?"
+    },
+    {
+     "who": "B",
+     "en": "We lost touch for a while, but we're catching up this weekend.",
+     "ko": "한동안 연락이 끊겼는데, 이번 주말에 만나서 밀린 얘기하기로 했어."
+    }
+   ],
+   "pron": {
+    "key": "th",
+    "words": [
+     "together",
+     "that",
+     "the",
+     "with",
+     "they"
+    ]
+   }
+  },
+  {
    "id": "l10",
    "stage": 2,
    "title": "업무 자기소개",
@@ -1173,18 +1602,18 @@
    "dialog": [
     {
      "who": "A",
-     "en": "So we plan to launch the update next month.",
-     "ko": "그래서 다음 달에 업데이트를 출시할 계획입니다."
+     "en": "So we plan to start fabrication next month.",
+     "ko": "그래서 다음 달에 제작을 시작할 계획입니다."
     },
     {
      "who": "B",
-     "en": "Just to clarify, is that after the final test?",
-     "ko": "확실히 하자면, 최종 테스트 이후인가요?"
+     "en": "Just to clarify, is that after the final design review?",
+     "ko": "확실히 하자면, 최종 설계 검토 이후인가요?"
     },
     {
      "who": "A",
-     "en": "Yes, right after the final test.",
-     "ko": "네, 최종 테스트 바로 다음입니다."
+     "en": "Yes, right after the design review.",
+     "ko": "네, 설계 검토 바로 다음입니다."
     },
     {
      "who": "B",
@@ -1289,10 +1718,10 @@
      "sk": "일정이 일주일 지연되고 있습니다."
     },
     {
-     "e": "It's almost done.",
-     "k": "거의 끝났습니다.",
-     "s": "The test report is almost [done].",
-     "sk": "테스트 보고서는 거의 끝났습니다."
+     "e": "We're wrapping up ~",
+     "k": "~을 마무리하는 중이에요",
+     "s": "We're [wrapping] up the final tests.",
+     "sk": "마지막 시험을 마무리하는 중이에요."
     },
     {
      "e": "The next step is to ~",
@@ -1315,8 +1744,8 @@
     },
     {
      "who": "B",
-     "en": "We're on track. The test report is almost done.",
-     "ko": "일정대로 가고 있어요. 테스트 보고서는 거의 끝났습니다."
+     "en": "We're on track. We're wrapping up the inspection plan.",
+     "ko": "순조로워요. 검사 계획을 마무리하는 중이에요."
     },
     {
      "who": "A",
@@ -1417,14 +1846,14 @@
     {
      "e": "We've found an issue with ~",
      "k": "~에서 문제를 발견했습니다",
-     "s": "We've found an [issue] with the sensor.",
-     "sk": "센서에서 문제를 발견했습니다."
+     "s": "We've found an [issue] with the motor controller.",
+     "sk": "모터 컨트롤러에서 문제를 발견했습니다."
     },
     {
      "e": "The root cause is ~",
      "k": "근본 원인은 ~입니다",
-     "s": "The root [cause] is a loose cable.",
-     "sk": "근본 원인은 헐거워진 케이블입니다."
+     "s": "The root [cause] is a wiring error.",
+     "sk": "근본 원인은 배선 오류입니다."
     },
     {
      "e": "It's under investigation.",
@@ -1441,8 +1870,8 @@
     {
      "e": "As a temporary fix, ~",
      "k": "임시 조치로",
-     "s": "As a temporary [fix], we replaced the part.",
-     "sk": "임시 조치로 부품을 교체했습니다."
+     "s": "As a temporary [fix], we replaced the sensor.",
+     "sk": "임시 조치로 센서를 교체했습니다."
     }
    ],
    "dialog": [
@@ -1553,10 +1982,10 @@
    "title": "프로세스 설명하기",
    "items": [
     {
-     "e": "First of all, ~",
-     "k": "우선",
-     "s": "First of [all], we check the parts.",
-     "sk": "우선 부품을 점검합니다."
+     "e": "Let me walk you through ~",
+     "k": "~을 차근차근 설명해 드릴게요",
+     "s": "Let me [walk] you through the inspection steps.",
+     "sk": "검사 단계를 차근차근 설명해 드릴게요."
     },
     {
      "e": "Once that's done, ~",
@@ -1591,8 +2020,8 @@
     },
     {
      "who": "B",
-     "en": "Sure. First of all, we check every part.",
-     "ko": "네. 우선 모든 부품을 점검합니다."
+     "en": "Sure. Let me walk you through it. We check every part first.",
+     "ko": "물론이죠. 차근차근 설명해 드릴게요. 먼저 모든 부품을 확인해요."
     },
     {
      "who": "A",
@@ -1634,10 +2063,10 @@
      "sk": "오류율이 3%로 떨어졌습니다."
     },
     {
-     "e": "stayed the same",
-     "k": "변동 없었다",
-     "s": "Production stayed the [same] this month.",
-     "sk": "이번 달 생산량은 변동이 없었습니다."
+     "e": "leveled off",
+     "k": "(변동 없이) 안정세가 되다",
+     "s": "The defect rate has [leveled] off.",
+     "sk": "불량률이 더 변하지 않고 안정됐어요."
     },
     {
      "e": "compared to last month",
@@ -1670,8 +2099,8 @@
     },
     {
      "who": "B",
-     "en": "It's two percent lower compared to last month.",
-     "ko": "지난달 대비 2% 낮습니다."
+     "en": "It's two percent lower, and the rate has leveled off.",
+     "ko": "2퍼센트 낮아졌고, 이제 안정세예요."
     }
    ],
    "pron": {
@@ -1724,8 +2153,8 @@
    "dialog": [
     {
      "who": "A",
-     "en": "The robot stopped three times during the shift.",
-     "ko": "근무 중에 로봇이 세 번 멈췄어요."
+     "en": "The robot stopped three times during the site test.",
+     "ko": "현장 시험 중에 로봇이 세 번 멈췄어요."
     },
     {
      "who": "B",
@@ -2200,7 +2629,7 @@
     {
      "e": "We need to requalify ~",
      "k": "~를 재인정해야 합니다",
-     "s": "We need to requalify the [procedure].",
+     "s": "We need to [requalify] the procedure.",
      "sk": "절차를 재인정해야 합니다."
     }
    ],
@@ -2376,6 +2805,282 @@
    }
   },
   {
+   "id": "l35",
+   "stage": 4,
+   "title": "시방서 요건 검토와 기술 질의",
+   "items": [
+    {
+     "e": "requirement",
+     "k": "요건",
+     "s": "Each [requirement] needs a verification method.",
+     "sk": "각 요건마다 검증 방법이 필요합니다."
+    },
+    {
+     "e": "verify by ~",
+     "k": "~로 검증하다",
+     "s": "We'll verify it by [analysis].",
+     "sk": "해석으로 검증하겠습니다."
+    },
+    {
+     "e": "key requirement",
+     "k": "핵심 요건",
+     "s": "This is a [key] requirement for safety.",
+     "sk": "이건 안전에 관한 핵심 요건입니다."
+    },
+    {
+     "e": "The clause is unclear.",
+     "k": "조항이 모호합니다.",
+     "s": "This [clause] is unclear to us.",
+     "sk": "이 조항이 저희에게는 모호합니다."
+    },
+    {
+     "e": "submit a technical query",
+     "k": "기술 질의를 제출하다",
+     "s": "We'll submit a technical [query].",
+     "sk": "기술 질의를 제출하겠습니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Did you finish reviewing the specification?",
+     "ko": "시방서 검토 끝났어요?"
+    },
+    {
+     "who": "B",
+     "en": "Almost. Each requirement has a verification method now.",
+     "ko": "거의요. 이제 요건마다 검증 방법이 있어요."
+    },
+    {
+     "who": "A",
+     "en": "Any open issues?",
+     "ko": "미결 사항 있어요?"
+    },
+    {
+     "who": "B",
+     "en": "One clause is unclear, so we'll submit a technical query.",
+     "ko": "조항 하나가 모호해서 기술 질의를 제출할 거예요."
+    }
+   ],
+   "pron": {
+    "key": "rl",
+    "words": [
+     "requirement",
+     "clarify",
+     "clause",
+     "really",
+     "verify"
+    ]
+   }
+  },
+  {
+   "id": "l36",
+   "stage": 4,
+   "title": "재료 성적서 검토와 승급",
+   "items": [
+    {
+     "e": "within the limits",
+     "k": "한계 범위 내",
+     "s": "The chemical composition is within the [limits].",
+     "sk": "화학성분이 한계 범위 내에 있습니다."
+    },
+    {
+     "e": "out of range",
+     "k": "범위를 벗어난",
+     "s": "The chromium content is out of [range].",
+     "sk": "크롬 함량이 범위를 벗어났습니다."
+    },
+    {
+     "e": "the edition of the code",
+     "k": "규격 년판",
+     "s": "Which [edition] of the code applies?",
+     "sk": "어떤 년판 규격이 적용되나요?"
+    },
+    {
+     "e": "upgrade the material",
+     "k": "재료를 승급하다",
+     "s": "We need to [upgrade] the material before use.",
+     "sk": "사용 전에 재료를 승급해야 합니다."
+    },
+    {
+     "e": "The report is missing ~",
+     "k": "성적서에 ~이 빠져 있습니다",
+     "s": "The report is missing the heat treatment [data].",
+     "sk": "성적서에 열처리 데이터가 빠져 있습니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Here's the material test report for the plates.",
+     "ko": "강판 재료 시험성적서입니다."
+    },
+    {
+     "who": "B",
+     "en": "Thanks. Is the chemical composition within the limits?",
+     "ko": "감사합니다. 화학성분은 한계 범위 내인가요?"
+    },
+    {
+     "who": "A",
+     "en": "Yes, but the report is missing the heat treatment data.",
+     "ko": "네, 그런데 열처리 데이터가 빠져 있어요."
+    },
+    {
+     "who": "B",
+     "en": "Please send it. We can't upgrade the material without it.",
+     "ko": "보내 주세요. 그게 없으면 재료를 승급할 수 없어요."
+    }
+   ],
+   "pron": {
+    "key": "final",
+    "words": [
+     "limit",
+     "heat",
+     "test",
+     "code",
+     "plate"
+    ]
+   }
+  },
+  {
+   "id": "l37",
+   "stage": 4,
+   "title": "위조·부정품 예방",
+   "items": [
+    {
+     "e": "counterfeit",
+     "k": "위조된",
+     "s": "We must prevent [counterfeit] parts.",
+     "sk": "위조 부품을 막아야 합니다."
+    },
+    {
+     "e": "suspect item",
+     "k": "의심 품목",
+     "s": "We found a [suspect] item.",
+     "sk": "의심 품목을 발견했습니다."
+    },
+    {
+     "e": "The price is unusually low.",
+     "k": "가격이 비정상적으로 낮습니다.",
+     "s": "The price is unusually [low].",
+     "sk": "가격이 비정상적으로 낮아요."
+    },
+    {
+     "e": "original manufacturer",
+     "k": "원 제조사",
+     "s": "Can you trace it to the original [manufacturer]?",
+     "sk": "원 제조사까지 추적할 수 있나요?"
+    },
+    {
+     "e": "quarantine",
+     "k": "격리하다",
+     "s": "Please [quarantine] the item for now.",
+     "sk": "일단 그 품목을 격리해 주세요."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "This supplier's price is unusually low.",
+     "ko": "이 공급자 가격이 비정상적으로 낮아요."
+    },
+    {
+     "who": "B",
+     "en": "That's a warning sign. Can they trace it to the original manufacturer?",
+     "ko": "경고 신호네요. 원 제조사까지 추적이 되나요?"
+    },
+    {
+     "who": "A",
+     "en": "Their certificate looks retyped.",
+     "ko": "성적서가 다시 타이핑된 것 같아요."
+    },
+    {
+     "who": "B",
+     "en": "Then treat it as a suspect item and quarantine it.",
+     "ko": "그럼 의심 품목으로 보고 격리하세요."
+    }
+   ],
+   "pron": {
+    "key": "stress",
+    "words": [
+     "COUN-ter-feit",
+     "SUS-pect",
+     "man-u-FAC-tur-er",
+     "QUAR-an-tine",
+     "cer-TIF-i-cate"
+    ]
+   }
+  },
+  {
+   "id": "l38",
+   "stage": 4,
+   "title": "교정과 측정장비",
+   "items": [
+    {
+     "e": "calibrated",
+     "k": "교정된",
+     "s": "Is this gauge [calibrated]?",
+     "sk": "이 게이지 교정됐나요?"
+    },
+    {
+     "e": "The calibration has expired.",
+     "k": "교정 기한이 지났습니다.",
+     "s": "The calibration has [expired].",
+     "sk": "교정 기한이 지났습니다."
+    },
+    {
+     "e": "out of tolerance",
+     "k": "허용 오차를 벗어난",
+     "s": "The gauge was out of [tolerance].",
+     "sk": "게이지가 허용 오차를 벗어났습니다."
+    },
+    {
+     "e": "evaluate previous measurements",
+     "k": "이전 측정을 평가하다",
+     "s": "We need to evaluate the previous [measurements].",
+     "sk": "이전 측정값들을 평가해야 합니다."
+    },
+    {
+     "e": "traceable to national standards",
+     "k": "국가표준에 소급되는",
+     "s": "It's traceable to national [standards].",
+     "sk": "국가표준에 소급됩니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "We used this torque wrench last week.",
+     "ko": "지난주에 이 토크렌치를 썼어요."
+    },
+    {
+     "who": "B",
+     "en": "Is it calibrated? The label looks old.",
+     "ko": "교정된 건가요? 라벨이 오래돼 보여요."
+    },
+    {
+     "who": "A",
+     "en": "You're right. The calibration has expired.",
+     "ko": "맞아요. 교정 기한이 지났네요."
+    },
+    {
+     "who": "B",
+     "en": "Then we need to evaluate the previous measurements.",
+     "ko": "그럼 이전 측정값들을 평가해야 해요."
+    }
+   ],
+   "pron": {
+    "key": "ed",
+    "words": [
+     "calibrated",
+     "expired",
+     "used",
+     "checked",
+     "measured"
+    ]
+   }
+  },
+  {
    "id": "v1",
    "stage": 5,
    "title": "동사 덩어리 (콜로케이션)",
@@ -2447,10 +3152,10 @@
      "sk": "그 말 듣고 안심했어."
     },
     {
-     "e": "confident",
-     "k": "자신 있는",
-     "s": "I feel more [confident] now.",
-     "sk": "이제 좀 더 자신감이 생겨."
+     "e": "overwhelmed",
+     "k": "벅찬, 감당이 안 되는",
+     "s": "I feel [overwhelmed] with all this work.",
+     "sk": "일이 너무 많아서 감당이 안 돼."
     },
     {
      "e": "nervous",
@@ -2573,16 +3278,16 @@
    "title": "연결어",
    "items": [
     {
-     "e": "however",
-     "k": "하지만",
-     "s": "It's expensive. [However], it works well.",
-     "sk": "비싸. 하지만 성능이 좋아."
+     "e": "On top of that, ~",
+     "k": "게다가, 그것도 모자라",
+     "s": "It was raining. On top of [that], I missed the bus.",
+     "sk": "비가 왔어. 게다가 버스까지 놓쳤어."
     },
     {
-     "e": "instead",
-     "k": "대신에",
-     "s": "Let's walk [instead].",
-     "sk": "대신 걸어가자."
+     "e": "That said, ~",
+     "k": "그렇긴 하지만",
+     "s": "It's expensive. That [said], it's worth it.",
+     "sk": "비싸. 그렇긴 해도 그만한 가치가 있어."
     },
     {
      "e": "otherwise",
@@ -2609,8 +3314,8 @@
     "words": [
      "as long as it works",
      "even though I was tired",
-     "instead of it",
-     "first of all"
+     "on top of that",
+     "that said"
     ]
    }
   },
@@ -2620,16 +3325,16 @@
    "title": "의견을 말하는 동사",
    "items": [
     {
-     "e": "suggest",
-     "k": "제안하다",
-     "s": "I [suggest] we start early.",
-     "sk": "일찍 시작하는 걸 제안해."
+     "e": "I'm leaning toward ~",
+     "k": "~ 쪽으로 마음이 기울어",
+     "s": "I'm [leaning] toward the second option.",
+     "sk": "두 번째 안 쪽으로 마음이 기울어."
     },
     {
-     "e": "recommend",
-     "k": "추천하다",
-     "s": "I'd [recommend] this restaurant.",
-     "sk": "이 식당 추천할게."
+     "e": "I'd go with ~",
+     "k": "(고른다면) 나는 ~로 할래",
+     "s": "If I were you, I'd [go] with the blue one.",
+     "sk": "나라면 파란 걸로 할래."
     },
     {
      "e": "assume",
@@ -2644,10 +3349,10 @@
      "sk": "그게 될지 모르겠어."
     },
     {
-     "e": "agree with ~",
-     "k": "~에 동의하다",
-     "s": "I totally [agree] with you.",
-     "sk": "완전 동의해."
+     "e": "I'm with you on ~",
+     "k": "~은 네 말에 동의해",
+     "s": "I'm [with] you on that.",
+     "sk": "그건 네 말에 동의해."
     }
    ],
    "dialog": [],
@@ -2668,10 +3373,10 @@
    "title": "원인과 결과",
    "items": [
     {
-     "e": "cause",
-     "k": "일으키다, 원인",
-     "s": "What [caused] the problem?",
-     "sk": "뭐가 문제를 일으켰어?"
+     "e": "stem from ~",
+     "k": "~에서 비롯되다",
+     "s": "Most of the delays [stem] from poor planning.",
+     "sk": "지연은 대부분 부실한 계획에서 비롯돼."
     },
     {
      "e": "result in ~",
@@ -2692,10 +3397,10 @@
      "sk": "스트레스는 실수로 이어질 수 있어."
     },
     {
-     "e": "affect",
-     "k": "영향을 주다",
-     "s": "The weather can [affect] my mood.",
-     "sk": "날씨가 기분에 영향을 줄 수 있어."
+     "e": "trigger",
+     "k": "촉발하다, 일으키다",
+     "s": "The smoke [triggered] the alarm.",
+     "sk": "연기 때문에 경보가 울렸어."
     }
    ],
    "dialog": [],
@@ -2716,22 +3421,22 @@
    "title": "비교하기",
    "items": [
     {
-     "e": "similar to ~",
-     "k": "~와 비슷한",
-     "s": "It's [similar] to my old phone.",
-     "sk": "예전 폰이랑 비슷해."
+     "e": "on par with ~",
+     "k": "~와 대등한 수준인",
+     "s": "Their quality is on [par] with ours.",
+     "sk": "그 회사 품질은 우리와 비슷한 수준이야."
     },
     {
-     "e": "different from ~",
-     "k": "~와 다른",
-     "s": "This is [different] from what I expected.",
-     "sk": "예상했던 거랑 달라."
+     "e": "a far cry from ~",
+     "k": "~와는 딴판인",
+     "s": "The hotel was a far [cry] from the photos.",
+     "sk": "호텔이 사진이랑은 딴판이었어."
     },
     {
-     "e": "much better",
-     "k": "훨씬 나은",
-     "s": "It's much [better] than before.",
-     "sk": "전보다 훨씬 나아."
+     "e": "way better",
+     "k": "훨씬 나은 (구어)",
+     "s": "This version is [way] better.",
+     "sk": "이 버전이 훨씬 나아."
     },
     {
      "e": "compared with ~",
@@ -2740,10 +3445,10 @@
      "sk": "작년과 비교해 가격이 올랐어."
     },
     {
-     "e": "the same as ~",
-     "k": "~와 같은",
-     "s": "My answer is the [same] as yours.",
-     "sk": "내 답도 너랑 같아."
+     "e": "not as ~ as I expected",
+     "k": "생각만큼 ~하지 않은",
+     "s": "It wasn't as [hard] as I expected.",
+     "sk": "생각만큼 어렵지 않았어."
     }
    ],
    "dialog": [],
@@ -2764,16 +3469,16 @@
    "title": "문제 해결",
    "items": [
     {
-     "e": "solve",
-     "k": "해결하다",
-     "s": "We need to [solve] this problem.",
-     "sk": "이 문제를 해결해야 해."
+     "e": "sort out",
+     "k": "해결하다, 정리하다",
+     "s": "Don't worry, I'll [sort] it out.",
+     "sk": "걱정 마, 내가 정리할게."
     },
     {
-     "e": "handle",
-     "k": "처리하다, 감당하다",
-     "s": "Can you [handle] it?",
-     "sk": "그거 처리할 수 있어?"
+     "e": "work around ~",
+     "k": "(문제를) 우회하다",
+     "s": "We can [work] around the problem for now.",
+     "sk": "일단 그 문제는 우회해서 갈 수 있어."
     },
     {
      "e": "deal with ~",
@@ -2782,16 +3487,16 @@
      "sk": "내일 처리할게."
     },
     {
-     "e": "fix",
-     "k": "고치다",
-     "s": "Can you [fix] my bike?",
-     "sk": "내 자전거 고쳐 줄 수 있어?"
+     "e": "tackle",
+     "k": "(어려운 문제에) 달려들다",
+     "s": "Let's [tackle] the biggest issue first.",
+     "sk": "제일 큰 문제부터 붙어 보자."
     },
     {
-     "e": "avoid",
-     "k": "피하다",
-     "s": "Try to [avoid] the rush hour.",
-     "sk": "출퇴근 시간은 피해 봐."
+     "e": "steer clear of ~",
+     "k": "~을 멀리하다, 피하다",
+     "s": "I try to steer [clear] of fast food.",
+     "sk": "패스트푸드는 멀리하려고 해."
     }
    ],
    "dialog": [],
@@ -2812,16 +3517,16 @@
    "title": "계획과 의도",
    "items": [
     {
-     "e": "plan to ~",
-     "k": "~할 계획이다",
-     "s": "I [plan] to visit Japan.",
-     "sk": "일본에 갈 계획이야."
+     "e": "I'm thinking of ~ing",
+     "k": "~할까 생각 중이야",
+     "s": "I'm [thinking] of changing jobs.",
+     "sk": "이직할까 생각 중이야."
     },
     {
-     "e": "intend to ~",
-     "k": "~할 의도이다",
-     "s": "I didn't [intend] to hurt you.",
-     "sk": "너한테 상처 줄 생각은 없었어."
+     "e": "be up for ~",
+     "k": "~할 마음이 있다",
+     "s": "Are you [up] for a hike this weekend?",
+     "sk": "이번 주말에 등산 갈 생각 있어?"
     },
     {
      "e": "be about to ~",
@@ -2853,6 +3558,2064 @@
      "stayed"
     ]
    }
+  },
+  {
+   "id": "l51",
+   "stage": 7,
+   "title": "경험 말하기",
+   "items": [
+    {
+     "e": "Have you ever ~?",
+     "k": "~해 본 적 있어?",
+     "s": "Have you ever [been] to Europe?",
+     "sk": "유럽 가 본 적 있어?"
+    },
+    {
+     "e": "I've never ~",
+     "k": "~해 본 적 없어",
+     "s": "I've [never] tried skydiving.",
+     "sk": "스카이다이빙은 해 본 적 없어."
+    },
+    {
+     "e": "a once-in-a-lifetime experience",
+     "k": "평생 한 번뿐인 경험",
+     "s": "It was a once-in-a-lifetime [experience].",
+     "sk": "평생 한 번뿐인 경험이었어."
+    },
+    {
+     "e": "back when ~",
+     "k": "~하던 시절에",
+     "s": "Back [when] I lived abroad, I traveled a lot.",
+     "sk": "해외 살 때 여행을 많이 했어."
+    },
+    {
+     "e": "It brings back memories.",
+     "k": "추억이 떠올라.",
+     "s": "This song brings back [memories].",
+     "sk": "이 노래 들으니 추억이 떠올라."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Have you ever lived abroad?",
+     "ko": "해외에서 살아 본 적 있어?"
+    },
+    {
+     "who": "B",
+     "en": "Yes, back when I was younger, for about a year.",
+     "ko": "응, 젊었을 때 1년 정도."
+    },
+    {
+     "who": "A",
+     "en": "How was it?",
+     "ko": "어땠어?"
+    },
+    {
+     "who": "B",
+     "en": "It was a once-in-a-lifetime experience. It still brings back memories.",
+     "ko": "평생 한 번뿐인 경험이었어. 아직도 추억이 떠올라."
+    }
+   ],
+   "pron": {
+    "key": "vb",
+    "words": [
+     "ever",
+     "never",
+     "lived",
+     "very",
+     "abroad"
+    ]
+   }
+  },
+  {
+   "id": "l52",
+   "stage": 7,
+   "title": "의견 묻고 답하기",
+   "items": [
+    {
+     "e": "What's your take on ~?",
+     "k": "~을 어떻게 봐?",
+     "s": "What's your [take] on remote work?",
+     "sk": "재택근무 어떻게 생각해?"
+    },
+    {
+     "e": "If you ask me, ~",
+     "k": "내 생각엔",
+     "s": "If you [ask] me, it saves a lot of time.",
+     "sk": "내 생각엔 시간이 많이 절약돼."
+    },
+    {
+     "e": "It depends on ~",
+     "k": "~에 따라 달라",
+     "s": "It [depends] on the job.",
+     "sk": "일에 따라 달라."
+    },
+    {
+     "e": "I see it differently.",
+     "k": "난 다르게 봐.",
+     "s": "I see it [differently].",
+     "sk": "난 좀 다르게 봐."
+    },
+    {
+     "e": "You have a point.",
+     "k": "일리 있네.",
+     "s": "Okay, you have a [point].",
+     "sk": "그래, 일리 있네."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "What's your take on remote work?",
+     "ko": "재택근무 어떻게 생각해?"
+    },
+    {
+     "who": "B",
+     "en": "If you ask me, it saves a lot of time.",
+     "ko": "내 생각엔 시간이 많이 절약돼."
+    },
+    {
+     "who": "A",
+     "en": "I see it differently. I miss talking to people.",
+     "ko": "난 좀 달라. 사람들이랑 얘기하는 게 그리워."
+    },
+    {
+     "who": "B",
+     "en": "You have a point. I guess it depends on the job.",
+     "ko": "일리 있네. 일에 따라 다른 것 같아."
+    }
+   ],
+   "pron": {
+    "key": "intonation",
+    "words": [
+     "What do you think?",
+     "Do you agree?",
+     "It depends.",
+     "You have a point."
+    ]
+   }
+  },
+  {
+   "id": "l53",
+   "stage": 7,
+   "title": "고민 상담과 조언",
+   "items": [
+    {
+     "e": "What should I do?",
+     "k": "어떻게 해야 할까?",
+     "s": "What [should] I do?",
+     "sk": "어떻게 해야 할까?"
+    },
+    {
+     "e": "If I were you, I'd ~",
+     "k": "내가 너라면 ~할 거야",
+     "s": "If I were you, I'd talk to your [boss].",
+     "sk": "내가 너라면 상사랑 얘기해 볼 거야."
+    },
+    {
+     "e": "Why don't you ~?",
+     "k": "~하는 게 어때?",
+     "s": "Why don't you take a [day] off?",
+     "sk": "하루 쉬는 게 어때?"
+    },
+    {
+     "e": "Don't be too hard on yourself.",
+     "k": "너무 자책하지 마.",
+     "s": "Don't be too [hard] on yourself.",
+     "sk": "너무 자책하지 마."
+    },
+    {
+     "e": "It's not the end of the world.",
+     "k": "세상 끝난 거 아니야.",
+     "s": "It's not the end of the [world].",
+     "sk": "세상 끝난 거 아니야."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "I made a big mistake at work today.",
+     "ko": "오늘 회사에서 큰 실수를 했어."
+    },
+    {
+     "who": "B",
+     "en": "Don't be too hard on yourself. It's not the end of the world.",
+     "ko": "너무 자책하지 마. 세상 끝난 거 아니야."
+    },
+    {
+     "who": "A",
+     "en": "What should I do?",
+     "ko": "어떻게 해야 할까?"
+    },
+    {
+     "who": "B",
+     "en": "If I were you, I'd talk to your boss tomorrow.",
+     "ko": "내가 너라면 내일 상사랑 얘기해 볼 거야."
+    }
+   ],
+   "pron": {
+    "key": "rl",
+    "words": [
+     "world",
+     "hard",
+     "really",
+     "yourself",
+     "wrong"
+    ]
+   }
+  },
+  {
+   "id": "l54",
+   "stage": 7,
+   "title": "계획과 목표",
+   "items": [
+    {
+     "e": "I'm planning to ~",
+     "k": "~할 계획이야",
+     "s": "I'm planning to [learn] Spanish.",
+     "sk": "스페인어를 배울 계획이야."
+    },
+    {
+     "e": "I'm determined to ~",
+     "k": "꼭 ~하기로 마음먹었어",
+     "s": "I'm [determined] to finish a full marathon.",
+     "sk": "풀코스 마라톤은 꼭 완주하기로 마음먹었어."
+    },
+    {
+     "e": "I've decided to ~",
+     "k": "~하기로 했어",
+     "s": "I've [decided] to change jobs.",
+     "sk": "이직하기로 했어."
+    },
+    {
+     "e": "step by step",
+     "k": "한 걸음씩",
+     "s": "I'm improving step by [step].",
+     "sk": "한 걸음씩 나아지고 있어."
+    },
+    {
+     "e": "stick to ~",
+     "k": "~를 꾸준히 지키다",
+     "s": "It's hard to [stick] to a routine.",
+     "sk": "루틴을 지키기가 어려워."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Do you have any goals for next year?",
+     "ko": "내년 목표 있어?"
+    },
+    {
+     "who": "B",
+     "en": "I'm determined to run a full marathon.",
+     "ko": "풀코스 마라톤은 꼭 뛰기로 마음먹었어."
+    },
+    {
+     "who": "A",
+     "en": "Wow. How are you preparing?",
+     "ko": "와. 어떻게 준비하고 있어?"
+    },
+    {
+     "who": "B",
+     "en": "Step by step. The hardest part is sticking to my routine.",
+     "ko": "한 걸음씩. 제일 어려운 건 루틴을 지키는 거야."
+    }
+   ],
+   "pron": {
+    "key": "final",
+    "words": [
+     "goal",
+     "step",
+     "stick",
+     "hard",
+     "part"
+    ]
+   }
+  },
+  {
+   "id": "l55",
+   "stage": 7,
+   "title": "정중하게 불만 말하기",
+   "items": [
+    {
+     "e": "I'm afraid there's a problem with ~",
+     "k": "~에 문제가 있는 것 같아요",
+     "s": "I'm afraid there's a problem with my [order].",
+     "sk": "제 주문에 문제가 있는 것 같아요."
+    },
+    {
+     "e": "This isn't what I ordered.",
+     "k": "제가 주문한 게 아니에요.",
+     "s": "This isn't what I [ordered].",
+     "sk": "제가 주문한 게 아니에요."
+    },
+    {
+     "e": "I'd like to speak to the manager.",
+     "k": "매니저와 얘기하고 싶어요.",
+     "s": "I'd like to speak to the [manager].",
+     "sk": "매니저와 얘기하고 싶어요."
+    },
+    {
+     "e": "I'd appreciate it if ~",
+     "k": "~해 주시면 감사하겠어요",
+     "s": "I'd appreciate it if you could [check] again.",
+     "sk": "다시 확인해 주시면 감사하겠어요."
+    },
+    {
+     "e": "That's not acceptable.",
+     "k": "그건 받아들이기 어렵네요.",
+     "s": "I'm sorry, but that's not [acceptable].",
+     "sk": "죄송하지만 받아들이기 어렵네요."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Here's your steak.",
+     "ko": "스테이크 나왔습니다."
+    },
+    {
+     "who": "B",
+     "en": "I'm afraid this isn't what I ordered. I asked for the fish.",
+     "ko": "죄송한데 제가 주문한 게 아니에요. 생선을 시켰어요."
+    },
+    {
+     "who": "A",
+     "en": "Oh, I'm so sorry about that.",
+     "ko": "아, 정말 죄송합니다."
+    },
+    {
+     "who": "B",
+     "en": "No worries. I'd appreciate it if you could change it.",
+     "ko": "괜찮아요. 바꿔 주시면 감사하겠어요."
+    }
+   ],
+   "pron": {
+    "key": "fp",
+    "words": [
+     "afraid",
+     "fish",
+     "if",
+     "for",
+     "coffee"
+    ]
+   }
+  },
+  {
+   "id": "l56",
+   "stage": 7,
+   "title": "뉴스와 시사 이야기",
+   "items": [
+    {
+     "e": "Did you hear about ~?",
+     "k": "~ 소식 들었어?",
+     "s": "Did you [hear] about the new policy?",
+     "sk": "새 정책 소식 들었어?"
+    },
+    {
+     "e": "According to ~",
+     "k": "~에 따르면",
+     "s": "According to the [news], prices will rise.",
+     "sk": "뉴스에 따르면 물가가 오른대."
+    },
+    {
+     "e": "It's a big deal.",
+     "k": "큰일이야. / 중요한 일이야.",
+     "s": "It's a big [deal] for small companies.",
+     "sk": "중소기업한테는 큰일이야."
+    },
+    {
+     "e": "I'm not surprised.",
+     "k": "놀랍지도 않아.",
+     "s": "Honestly, I'm not [surprised].",
+     "sk": "솔직히 놀랍지도 않아."
+    },
+    {
+     "e": "We'll see.",
+     "k": "두고 보자.",
+     "s": "Well, we'll [see].",
+     "sk": "글쎄, 두고 보자."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Did you hear about the new energy policy?",
+     "ko": "새 에너지 정책 소식 들었어?"
+    },
+    {
+     "who": "B",
+     "en": "Yes. According to the news, prices will rise.",
+     "ko": "응. 뉴스에 따르면 물가가 오른대."
+    },
+    {
+     "who": "A",
+     "en": "That's a big deal for factories.",
+     "ko": "공장들한테는 큰일이네."
+    },
+    {
+     "who": "B",
+     "en": "I'm not surprised, though. We'll see what happens.",
+     "ko": "놀랍진 않아. 어떻게 되는지 두고 보자."
+    }
+   ],
+   "pron": {
+    "key": "stress",
+    "words": [
+     "ac-CORD-ing",
+     "EN-er-gy",
+     "POL-i-cy",
+     "sur-PRISED",
+     "FAC-to-ries"
+    ]
+   }
+  },
+  {
+   "id": "l57",
+   "stage": 7,
+   "title": "칭찬과 감사",
+   "items": [
+    {
+     "e": "You nailed it.",
+     "k": "완벽하게 해냈어.",
+     "s": "Your presentation? You [nailed] it.",
+     "sk": "네 발표? 완벽했어."
+    },
+    {
+     "e": "I'm impressed.",
+     "k": "인상 깊어.",
+     "s": "I'm really [impressed].",
+     "sk": "정말 인상 깊어."
+    },
+    {
+     "e": "That means a lot.",
+     "k": "그 말 정말 큰 힘이 돼.",
+     "s": "Thanks, that means a [lot].",
+     "sk": "고마워, 큰 힘이 돼."
+    },
+    {
+     "e": "I couldn't have done it without ~",
+     "k": "~ 없었으면 못 했을 거야",
+     "s": "I couldn't have done it without [you].",
+     "sk": "너 없었으면 못 했을 거야."
+    },
+    {
+     "e": "You're too kind.",
+     "k": "과찬이야.",
+     "s": "Oh, you're too [kind].",
+     "sk": "과찬이야."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Your presentation was great. I'm impressed.",
+     "ko": "발표 정말 좋았어. 인상 깊었어."
+    },
+    {
+     "who": "B",
+     "en": "Thanks, that means a lot.",
+     "ko": "고마워, 큰 힘이 된다."
+    },
+    {
+     "who": "A",
+     "en": "Seriously, you nailed it.",
+     "ko": "진짜로, 완벽하게 해냈어."
+    },
+    {
+     "who": "B",
+     "en": "I couldn't have done it without your help.",
+     "ko": "네 도움 없었으면 못 했을 거야."
+    }
+   ],
+   "pron": {
+    "key": "iee",
+    "words": [
+     "impressed",
+     "it",
+     "means",
+     "really",
+     "did"
+    ]
+   }
+  },
+  {
+   "id": "l58",
+   "stage": 7,
+   "title": "추억과 예전 습관",
+   "items": [
+    {
+     "e": "I used to ~",
+     "k": "예전엔 ~하곤 했어",
+     "s": "I [used] to play soccer every day.",
+     "sk": "예전엔 매일 축구했어."
+    },
+    {
+     "e": "when I was a kid",
+     "k": "어렸을 때",
+     "s": "When I was a [kid], I loved comics.",
+     "sk": "어렸을 땐 만화를 좋아했어."
+    },
+    {
+     "e": "Those were the days.",
+     "k": "그때가 좋았지.",
+     "s": "Those were the [days].",
+     "sk": "그때가 좋았지."
+    },
+    {
+     "e": "I miss ~",
+     "k": "~가 그리워",
+     "s": "I [miss] those summer nights.",
+     "sk": "그 여름밤들이 그리워."
+    },
+    {
+     "e": "Time flies.",
+     "k": "시간 참 빠르다.",
+     "s": "Time [flies], doesn't it?",
+     "sk": "시간 참 빠르지?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Do you still play soccer?",
+     "ko": "아직 축구해?"
+    },
+    {
+     "who": "B",
+     "en": "Not anymore. I used to play every day when I was a kid.",
+     "ko": "이젠 안 해. 어릴 땐 매일 했었는데."
+    },
+    {
+     "who": "A",
+     "en": "Those were the days, right?",
+     "ko": "그때가 좋았지?"
+    },
+    {
+     "who": "B",
+     "en": "Yeah, time flies. I miss those summer nights.",
+     "ko": "응, 시간 참 빠르다. 그 여름밤들이 그리워."
+    }
+   ],
+   "pron": {
+    "key": "final",
+    "words": [
+     "kid",
+     "miss",
+     "night",
+     "used",
+     "back"
+    ]
+   }
+  },
+  {
+   "id": "l59",
+   "stage": 7,
+   "title": "가정과 상상",
+   "items": [
+    {
+     "e": "If I had more time, I'd ~",
+     "k": "시간이 더 있으면 ~할 텐데",
+     "s": "If I had more time, I'd [travel] more.",
+     "sk": "시간이 더 있으면 여행을 더 할 텐데."
+    },
+    {
+     "e": "What would you do if ~?",
+     "k": "~라면 뭐 할 거야?",
+     "s": "What would you do if you won the [lottery]?",
+     "sk": "복권에 당첨되면 뭐 할 거야?"
+    },
+    {
+     "e": "I wish I could ~",
+     "k": "~할 수 있으면 좋겠어",
+     "s": "I wish I could speak English [fluently].",
+     "sk": "영어를 유창하게 하면 좋겠어."
+    },
+    {
+     "e": "It would be nice to ~",
+     "k": "~하면 좋겠다",
+     "s": "It would be nice to live by the [sea].",
+     "sk": "바닷가에 살면 좋겠다."
+    },
+    {
+     "e": "Imagine if ~",
+     "k": "~라고 상상해 봐",
+     "s": "[Imagine] if we had a four-day week.",
+     "sk": "주 4일 근무라고 상상해 봐."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "What would you do if you won the lottery?",
+     "ko": "복권에 당첨되면 뭐 할 거야?"
+    },
+    {
+     "who": "B",
+     "en": "I'd quit my job and travel the world.",
+     "ko": "일 그만두고 세계 여행할 거야."
+    },
+    {
+     "who": "A",
+     "en": "Really? I'd buy a house by the sea.",
+     "ko": "진짜? 난 바닷가에 집 살 거야."
+    },
+    {
+     "who": "B",
+     "en": "That would be nice. I wish I could do both.",
+     "ko": "그것도 좋겠다. 둘 다 할 수 있으면 좋겠어."
+    }
+   ],
+   "pron": {
+    "key": "linking",
+    "words": [
+     "What would you do?",
+     "If I had more time",
+     "Imagine if",
+     "by the sea"
+    ]
+   }
+  },
+  {
+   "id": "l60",
+   "stage": 7,
+   "title": "대화 마무리와 작별",
+   "items": [
+    {
+     "e": "It was great talking to you.",
+     "k": "얘기 즐거웠어.",
+     "s": "It was great [talking] to you.",
+     "sk": "얘기 나눠서 즐거웠어."
+    },
+    {
+     "e": "Let's keep in touch.",
+     "k": "계속 연락하자.",
+     "s": "Let's keep in [touch].",
+     "sk": "계속 연락하자."
+    },
+    {
+     "e": "Take care.",
+     "k": "잘 지내.",
+     "s": "Take [care], see you soon.",
+     "sk": "잘 지내, 곧 봐."
+    },
+    {
+     "e": "I should get going.",
+     "k": "이제 가 봐야겠어.",
+     "s": "I should get [going].",
+     "sk": "이제 가 봐야겠어."
+    },
+    {
+     "e": "Say hi to ~ for me.",
+     "k": "~에게 안부 전해 줘.",
+     "s": "Say hi to your [family] for me.",
+     "sk": "가족들한테 안부 전해 줘."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "It's getting late. I should get going.",
+     "ko": "늦었네. 이제 가 봐야겠어."
+    },
+    {
+     "who": "B",
+     "en": "It was great talking to you.",
+     "ko": "얘기 즐거웠어."
+    },
+    {
+     "who": "A",
+     "en": "You too. Let's keep in touch.",
+     "ko": "나도. 계속 연락하자."
+    },
+    {
+     "who": "B",
+     "en": "Definitely. Take care and say hi to your family for me.",
+     "ko": "물론이지. 잘 지내고 가족들한테 안부 전해 줘."
+    }
+   ],
+   "pron": {
+    "key": "intonation",
+    "words": [
+     "It was great talking to you.",
+     "Let's keep in touch!",
+     "Take care.",
+     "See you soon!"
+    ]
+   }
+  },
+  {
+   "id": "l39",
+   "stage": 8,
+   "title": "요구사항 정의와 추적",
+   "items": [
+    {
+     "e": "system requirements",
+     "k": "시스템 요구사항",
+     "s": "We're writing the system [requirements] now.",
+     "sk": "지금 시스템 요구사항을 작성 중입니다."
+    },
+    {
+     "e": "trace back to ~",
+     "k": "~로 추적되다",
+     "s": "Every test should trace back to a [requirement].",
+     "sk": "모든 시험은 요구사항으로 추적되어야 합니다."
+    },
+    {
+     "e": "The customer expects ~",
+     "k": "고객은 ~를 기대합니다",
+     "s": "The customer expects higher [accuracy].",
+     "sk": "고객은 더 높은 정확도를 기대합니다."
+    },
+    {
+     "e": "out of scope",
+     "k": "범위 밖",
+     "s": "That feature is out of [scope].",
+     "sk": "그 기능은 범위 밖입니다."
+    },
+    {
+     "e": "lock down ~",
+     "k": "~를 확정하다",
+     "s": "Let's lock [down] the requirements this week.",
+     "sk": "이번 주에 요구사항을 확정합시다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Are the system requirements ready?",
+     "ko": "시스템 요구사항 준비됐어요?"
+    },
+    {
+     "who": "B",
+     "en": "Almost. Every test will trace back to a requirement.",
+     "ko": "거의요. 모든 시험이 요구사항으로 추적될 거예요."
+    },
+    {
+     "who": "A",
+     "en": "The customer also asked for remote monitoring.",
+     "ko": "고객이 원격 모니터링도 요청했어요."
+    },
+    {
+     "who": "B",
+     "en": "That's out of scope for now. Let's lock down the current list first.",
+     "ko": "그건 지금은 범위 밖이에요. 현재 목록부터 확정합시다."
+    }
+   ],
+   "pron": {
+    "key": "rl",
+    "words": [
+     "requirement",
+     "trace",
+     "really",
+     "lock",
+     "list"
+    ]
+   }
+  },
+  {
+   "id": "l40",
+   "stage": 8,
+   "title": "설계 검토 게이트",
+   "items": [
+    {
+     "e": "design review",
+     "k": "설계 검토",
+     "s": "The design review is on [Friday].",
+     "sk": "설계 검토는 금요일입니다."
+    },
+    {
+     "e": "pass the gate",
+     "k": "게이트를 통과하다",
+     "s": "We need these documents to pass the [gate].",
+     "sk": "게이트를 통과하려면 이 문서들이 필요합니다."
+    },
+    {
+     "e": "action item",
+     "k": "후속 조치 항목",
+     "s": "Let's assign an owner to each action [item].",
+     "sk": "후속 조치 항목마다 담당자를 정합시다."
+    },
+    {
+     "e": "The design is frozen.",
+     "k": "설계가 동결되었습니다.",
+     "s": "The design is [frozen] after this review.",
+     "sk": "이번 검토 후 설계가 동결됩니다."
+    },
+    {
+     "e": "open issues",
+     "k": "미결 사항",
+     "s": "We still have three open [issues].",
+     "sk": "아직 미결 사항이 세 개 있습니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Are we ready for the design review on Friday?",
+     "ko": "금요일 설계 검토 준비됐어요?"
+    },
+    {
+     "who": "B",
+     "en": "Mostly. We still have three open issues.",
+     "ko": "대부분요. 아직 미결 사항이 세 개 있어요."
+    },
+    {
+     "who": "A",
+     "en": "Can we pass the gate with them?",
+     "ko": "그 상태로 게이트를 통과할 수 있을까요?"
+    },
+    {
+     "who": "B",
+     "en": "Only if we assign an owner and a due date to each action item.",
+     "ko": "조치 항목마다 담당자와 기한을 정해야만 가능해요."
+    }
+   ],
+   "pron": {
+    "key": "fp",
+    "words": [
+     "Friday",
+     "frozen",
+     "before",
+     "if",
+     "off"
+    ]
+   }
+  },
+  {
+   "id": "l41",
+   "stage": 8,
+   "title": "설계 변경 관리",
+   "items": [
+    {
+     "e": "change request",
+     "k": "변경 요청",
+     "s": "Please submit a change [request] first.",
+     "sk": "먼저 변경 요청서를 제출해 주세요."
+    },
+    {
+     "e": "affect the schedule",
+     "k": "일정에 영향을 주다",
+     "s": "Will this change affect the [schedule]?",
+     "sk": "이 변경이 일정에 영향을 주나요?"
+    },
+    {
+     "e": "impact assessment",
+     "k": "영향 평가",
+     "s": "We need an impact [assessment].",
+     "sk": "영향 평가가 필요합니다."
+    },
+    {
+     "e": "update the drawings",
+     "k": "도면을 개정하다",
+     "s": "We'll update the [drawings] by Monday.",
+     "sk": "월요일까지 도면을 개정하겠습니다."
+    },
+    {
+     "e": "the latest revision",
+     "k": "최신 개정판",
+     "s": "Make sure you use the latest [revision].",
+     "sk": "반드시 최신 개정판을 사용하세요."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "The motor bracket needs to be thicker.",
+     "ko": "모터 브래킷을 더 두껍게 해야 해요."
+    },
+    {
+     "who": "B",
+     "en": "Okay. Please submit a change request first.",
+     "ko": "네. 먼저 변경 요청서를 제출해 주세요."
+    },
+    {
+     "who": "A",
+     "en": "Will it affect the schedule?",
+     "ko": "일정에 영향이 있을까요?"
+    },
+    {
+     "who": "B",
+     "en": "We'll check with an impact assessment and update the drawings.",
+     "ko": "영향 평가로 확인하고 도면을 개정할게요."
+    }
+   ],
+   "pron": {
+    "key": "vb",
+    "words": [
+     "revision",
+     "have",
+     "over",
+     "every",
+     "valve"
+    ]
+   }
+  },
+  {
+   "id": "l42",
+   "stage": 8,
+   "title": "구매 일정과 장납기 품목",
+   "items": [
+    {
+     "e": "long-lead item",
+     "k": "장납기 품목",
+     "s": "The gearbox is a long-lead [item].",
+     "sk": "감속기는 장납기 품목입니다."
+    },
+    {
+     "e": "lead time",
+     "k": "납기(리드타임)",
+     "s": "What's the lead [time] for this part?",
+     "sk": "이 부품 납기가 얼마나 되나요?"
+    },
+    {
+     "e": "place an order",
+     "k": "발주하다",
+     "s": "We should place the [order] this week.",
+     "sk": "이번 주에 발주해야 합니다."
+    },
+    {
+     "e": "request a quote",
+     "k": "견적을 요청하다",
+     "s": "Let's request a [quote] from two suppliers.",
+     "sk": "두 공급자에게 견적을 요청합시다."
+    },
+    {
+     "e": "approved vendor list",
+     "k": "승인 공급자 목록(AVL)",
+     "s": "Is this supplier on the approved vendor [list]?",
+     "sk": "이 공급자가 승인 공급자 목록에 있나요?"
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "What's the lead time for the gearbox?",
+     "ko": "감속기 납기가 얼마나 돼요?"
+    },
+    {
+     "who": "B",
+     "en": "About sixteen weeks. It's a long-lead item.",
+     "ko": "16주 정도요. 장납기 품목이에요."
+    },
+    {
+     "who": "A",
+     "en": "Then we should place the order this week.",
+     "ko": "그럼 이번 주에 발주해야겠네요."
+    },
+    {
+     "who": "B",
+     "en": "Agreed. Let's request a quote from two approved suppliers today.",
+     "ko": "동의해요. 오늘 승인 공급자 두 곳에 견적을 요청합시다."
+    }
+   ],
+   "pron": {
+    "key": "numbers",
+    "words": [
+     "sixteen",
+     "sixty",
+     "fourteen",
+     "forty",
+     "weeks"
+    ]
+   }
+  },
+  {
+   "id": "l43",
+   "stage": 8,
+   "title": "공장 인수시험(FAT)",
+   "items": [
+    {
+     "e": "factory acceptance test",
+     "k": "공장 인수시험(FAT)",
+     "s": "The factory acceptance [test] starts tomorrow.",
+     "sk": "공장 인수시험은 내일 시작합니다."
+    },
+    {
+     "e": "test procedure",
+     "k": "시험 절차서",
+     "s": "Has the customer approved the test [procedure]?",
+     "sk": "고객이 시험 절차서를 승인했나요?"
+    },
+    {
+     "e": "punch list",
+     "k": "미비 사항 목록",
+     "s": "Let's add it to the punch [list].",
+     "sk": "그건 미비 사항 목록에 추가합시다."
+    },
+    {
+     "e": "pass the test",
+     "k": "시험에 합격하다",
+     "s": "The emergency stop [passed] the test.",
+     "sk": "비상정지가 시험에 합격했습니다."
+    },
+    {
+     "e": "sign off on ~",
+     "k": "~를 최종 승인하다",
+     "s": "The customer will sign [off] on the results.",
+     "sk": "고객이 결과를 최종 승인할 겁니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "Is everything ready for the factory acceptance test?",
+     "ko": "공장 인수시험 준비 다 됐어요?"
+    },
+    {
+     "who": "B",
+     "en": "Yes. The customer approved the test procedure last week.",
+     "ko": "네. 고객이 지난주에 시험 절차서를 승인했어요."
+    },
+    {
+     "who": "A",
+     "en": "What about the minor cable issue?",
+     "ko": "작은 케이블 문제는요?"
+    },
+    {
+     "who": "B",
+     "en": "Let's add it to the punch list. It won't affect the test.",
+     "ko": "미비 사항 목록에 넣읍시다. 시험엔 영향이 없어요."
+    }
+   ],
+   "pron": {
+    "key": "iee",
+    "words": [
+     "it",
+     "is",
+     "week",
+     "list",
+     "these"
+    ]
+   }
+  },
+  {
+   "id": "l44",
+   "stage": 8,
+   "title": "현장 설치와 인수(SAT)",
+   "items": [
+    {
+     "e": "on site",
+     "k": "현장에서",
+     "s": "Our team will be on [site] next week.",
+     "sk": "저희 팀이 다음 주에 현장에 갑니다."
+    },
+    {
+     "e": "site acceptance test",
+     "k": "현장 인수시험(SAT)",
+     "s": "The site acceptance [test] went well.",
+     "sk": "현장 인수시험이 잘 끝났습니다."
+    },
+    {
+     "e": "commissioning",
+     "k": "시운전",
+     "s": "Commissioning will take about two [weeks].",
+     "sk": "시운전은 약 2주 걸립니다."
+    },
+    {
+     "e": "hand over",
+     "k": "인계하다",
+     "s": "We'll hand [over] the system on Friday.",
+     "sk": "금요일에 시스템을 인계하겠습니다."
+    },
+    {
+     "e": "training for operators",
+     "k": "운전원 교육",
+     "s": "We'll provide training for the [operators].",
+     "sk": "운전원 교육을 제공하겠습니다."
+    }
+   ],
+   "dialog": [
+    {
+     "who": "A",
+     "en": "When will your team be on site?",
+     "ko": "팀이 언제 현장에 오나요?"
+    },
+    {
+     "who": "B",
+     "en": "Next Monday. Commissioning will take about two weeks.",
+     "ko": "다음 주 월요일요. 시운전은 2주 정도 걸려요."
+    },
+    {
+     "who": "A",
+     "en": "And the site acceptance test?",
+     "ko": "현장 인수시험은요?"
+    },
+    {
+     "who": "B",
+     "en": "Right after that. Then we'll hand over the system and train the operators.",
+     "ko": "그 바로 뒤예요. 그다음 시스템을 인계하고 운전원을 교육할 거예요."
+    }
+   ],
+   "pron": {
+    "key": "linking",
+    "words": [
+     "on site",
+     "hand it over",
+     "take about two weeks",
+     "right after that"
+    ]
+   }
+  },
+  {
+   "id": "v11",
+   "stage": 9,
+   "title": "업무 동사 1",
+   "items": [
+    {
+     "e": "implement",
+     "k": "시행하다, 적용하다",
+     "s": "We'll [implement] the new process next month.",
+     "sk": "다음 달에 새 프로세스를 시행합니다."
+    },
+    {
+     "e": "ensure",
+     "k": "보장하다, 확실히 하다",
+     "s": "Please [ensure] the data is correct.",
+     "sk": "데이터가 정확한지 꼭 확인해 주세요."
+    },
+    {
+     "e": "confirm",
+     "k": "확정하다, 확인하다",
+     "s": "Can you [confirm] the date?",
+     "sk": "날짜 확정해 주실 수 있나요?"
+    },
+    {
+     "e": "review",
+     "k": "검토하다",
+     "s": "I'll [review] the document today.",
+     "sk": "오늘 문서를 검토할게요."
+    },
+    {
+     "e": "approve",
+     "k": "승인하다",
+     "s": "The manager will [approve] it.",
+     "sk": "매니저가 승인할 거예요."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "stress",
+    "words": [
+     "IM-ple-ment",
+     "en-SURE",
+     "con-FIRM",
+     "re-VIEW",
+     "ap-PROVE"
+    ]
+   }
+  },
+  {
+   "id": "v12",
+   "stage": 9,
+   "title": "업무 동사 2",
+   "items": [
+    {
+     "e": "submit",
+     "k": "제출하다",
+     "s": "Please [submit] the form by Friday.",
+     "sk": "금요일까지 양식을 제출해 주세요."
+    },
+    {
+     "e": "escalate",
+     "k": "(윗선에) 올리다, 확대되다",
+     "s": "If it's not fixed by Friday, I'll [escalate] it.",
+     "sk": "금요일까지 안 고쳐지면 윗선에 올릴게."
+    },
+    {
+     "e": "coordinate",
+     "k": "조율하다",
+     "s": "Can you [coordinate] with the other team?",
+     "sk": "다른 팀과 조율해 줄 수 있어요?"
+    },
+    {
+     "e": "prioritize",
+     "k": "우선순위를 두다",
+     "s": "We need to [prioritize] safety.",
+     "sk": "안전을 우선해야 합니다."
+    },
+    {
+     "e": "delegate",
+     "k": "위임하다",
+     "s": "You should [delegate] some tasks.",
+     "sk": "일부 업무는 위임하는 게 좋아요."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "stress",
+    "words": [
+     "sub-MIT",
+     "ES-ca-late",
+     "co-OR-di-nate",
+     "pri-OR-i-tize",
+     "DEL-e-gate"
+    ]
+   }
+  },
+  {
+   "id": "v13",
+   "stage": 9,
+   "title": "업무 명사",
+   "items": [
+    {
+     "e": "bottleneck",
+     "k": "병목, 걸림돌",
+     "s": "Testing is the main [bottleneck] right now.",
+     "sk": "지금은 시험이 가장 큰 병목이야."
+    },
+    {
+     "e": "trade-off",
+     "k": "맞바꿈, 득실 관계",
+     "s": "There's always a [trade-off] between cost and speed.",
+     "sk": "비용과 속도 사이엔 늘 맞바꿈이 있어."
+    },
+    {
+     "e": "workaround",
+     "k": "임시 우회 방법",
+     "s": "We found a [workaround] for now.",
+     "sk": "일단 우회 방법을 찾았어."
+    },
+    {
+     "e": "milestone",
+     "k": "주요 단계, 이정표",
+     "s": "We hit our first [milestone] last week.",
+     "sk": "지난주 첫 번째 주요 단계를 달성했어."
+    },
+    {
+     "e": "deliverable",
+     "k": "산출물",
+     "s": "The final [deliverable] is a test report.",
+     "sk": "최종 산출물은 시험 보고서야."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "rl",
+    "words": [
+     "bottleneck",
+     "trade-off",
+     "really",
+     "rule",
+     "milestone"
+    ]
+   }
+  },
+  {
+   "id": "v14",
+   "stage": 9,
+   "title": "품질 어휘",
+   "items": [
+    {
+     "e": "defect",
+     "k": "결함",
+     "s": "We found a [defect] in the weld.",
+     "sk": "용접부에서 결함을 발견했어요."
+    },
+    {
+     "e": "inspection",
+     "k": "검사",
+     "s": "The [inspection] is tomorrow.",
+     "sk": "검사는 내일입니다."
+    },
+    {
+     "e": "deviation",
+     "k": "편차, (기준) 이탈",
+     "s": "Any [deviation] must be documented.",
+     "sk": "모든 이탈은 기록해야 해요."
+    },
+    {
+     "e": "compliance",
+     "k": "준수, 적합성",
+     "s": "We check [compliance] every year.",
+     "sk": "매년 준수 여부를 점검합니다."
+    },
+    {
+     "e": "stringent",
+     "k": "(규정이) 엄격한",
+     "s": "The requirements are very [stringent].",
+     "sk": "요구사항이 매우 엄격해요."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "final",
+    "words": [
+     "defect",
+     "standard",
+     "check",
+     "strict",
+     "weld"
+    ]
+   }
+  },
+  {
+   "id": "v15",
+   "stage": 9,
+   "title": "변화의 정도",
+   "items": [
+    {
+     "e": "significant",
+     "k": "상당한",
+     "s": "There was a [significant] change.",
+     "sk": "상당한 변화가 있었어요."
+    },
+    {
+     "e": "gradual",
+     "k": "점진적인",
+     "s": "We saw a [gradual] improvement.",
+     "sk": "점진적인 개선이 있었어요."
+    },
+    {
+     "e": "sharp",
+     "k": "급격한",
+     "s": "Sales had a [sharp] drop.",
+     "sk": "매출이 급락했어요."
+    },
+    {
+     "e": "steady",
+     "k": "꾸준한",
+     "s": "Growth has been [steady].",
+     "sk": "성장이 꾸준했어요."
+    },
+    {
+     "e": "slight",
+     "k": "약간의",
+     "s": "There's a [slight] delay.",
+     "sk": "약간의 지연이 있어요."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "stress",
+    "words": [
+     "sig-NIF-i-cant",
+     "GRAD-u-al",
+     "SHARP",
+     "STEAD-y",
+     "SLIGHT"
+    ]
+   }
+  },
+  {
+   "id": "v16",
+   "stage": 9,
+   "title": "뉴스 어휘",
+   "items": [
+    {
+     "e": "controversial",
+     "k": "논란이 많은",
+     "s": "It was a [controversial] decision.",
+     "sk": "논란이 많은 결정이었어."
+    },
+    {
+     "e": "policy",
+     "k": "정책",
+     "s": "The new [policy] starts in May.",
+     "sk": "새 정책은 5월에 시작돼요."
+    },
+    {
+     "e": "inflation",
+     "k": "물가 상승",
+     "s": "Rising [inflation] is hurting families.",
+     "sk": "물가 상승이 가계에 부담을 주고 있어."
+    },
+    {
+     "e": "impact",
+     "k": "영향",
+     "s": "It had a big [impact] on prices.",
+     "sk": "가격에 큰 영향을 줬어요."
+    },
+    {
+     "e": "crisis",
+     "k": "위기",
+     "s": "They handled the [crisis] well.",
+     "sk": "위기를 잘 대처했어요."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "stress",
+    "words": [
+     "con-tro-VER-sial",
+     "POL-i-cy",
+     "in-FLA-tion",
+     "IM-pact",
+     "CRI-sis"
+    ]
+   }
+  },
+  {
+   "id": "v17",
+   "stage": 9,
+   "title": "기술 어휘",
+   "items": [
+    {
+     "e": "glitch",
+     "k": "(작은) 오류",
+     "s": "There was a [glitch] in the software.",
+     "sk": "소프트웨어에 작은 오류가 있었어."
+    },
+    {
+     "e": "troubleshoot",
+     "k": "문제를 찾아 해결하다",
+     "s": "I spent all morning trying to [troubleshoot] the printer.",
+     "sk": "아침 내내 프린터 문제를 잡느라 보냈어."
+    },
+    {
+     "e": "compatible",
+     "k": "호환되는",
+     "s": "Is this charger [compatible] with my phone?",
+     "sk": "이 충전기 내 폰이랑 호환돼?"
+    },
+    {
+     "e": "user-friendly",
+     "k": "쓰기 쉬운",
+     "s": "The new app is really [user-friendly].",
+     "sk": "새 앱은 정말 쓰기 편해."
+    },
+    {
+     "e": "outdated",
+     "k": "구식인, 오래된",
+     "s": "Our manual is a bit [outdated].",
+     "sk": "우리 매뉴얼은 좀 오래됐어."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "fp",
+    "words": [
+     "glitch",
+     "friendly",
+     "phone",
+     "for",
+     "after"
+    ]
+   }
+  },
+  {
+   "id": "v18",
+   "stage": 9,
+   "title": "안전 어휘",
+   "items": [
+    {
+     "e": "hazard",
+     "k": "위험 요소",
+     "s": "There's a fire [hazard] here.",
+     "sk": "여기 화재 위험이 있어요."
+    },
+    {
+     "e": "precaution",
+     "k": "예방 조치",
+     "s": "Take every [precaution].",
+     "sk": "모든 예방 조치를 하세요."
+    },
+    {
+     "e": "injury",
+     "k": "부상",
+     "s": "Report any [injury] right away.",
+     "sk": "부상은 즉시 보고하세요."
+    },
+    {
+     "e": "emergency",
+     "k": "비상",
+     "s": "Call this number in an [emergency].",
+     "sk": "비상시 이 번호로 전화하세요."
+    },
+    {
+     "e": "protective",
+     "k": "보호용의",
+     "s": "Wear [protective] gloves.",
+     "sk": "보호 장갑을 착용하세요."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "iee",
+    "words": [
+     "injury",
+     "it",
+     "this",
+     "fix",
+     "need"
+    ]
+   }
+  },
+  {
+   "id": "v19",
+   "stage": 9,
+   "title": "일정 어휘",
+   "items": [
+    {
+     "e": "postpone",
+     "k": "연기하다",
+     "s": "We had to [postpone] the trip.",
+     "sk": "여행을 연기해야 했어요."
+    },
+    {
+     "e": "reschedule",
+     "k": "일정을 다시 잡다",
+     "s": "Let's [reschedule] for Monday.",
+     "sk": "월요일로 다시 잡읍시다."
+    },
+    {
+     "e": "ahead of schedule",
+     "k": "예정보다 빨리",
+     "s": "We're ahead of [schedule].",
+     "sk": "예정보다 앞서 있어요."
+    },
+    {
+     "e": "tight",
+     "k": "(일정이) 빠듯한",
+     "s": "The schedule is really [tight].",
+     "sk": "일정이 정말 빠듯해."
+    },
+    {
+     "e": "overdue",
+     "k": "기한이 지난",
+     "s": "This payment is [overdue].",
+     "sk": "이 지불은 기한이 지났어요."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "stress",
+    "words": [
+     "post-PONE",
+     "re-SCHED-ule",
+     "a-HEAD",
+     "TIGHT",
+     "o-ver-DUE"
+    ]
+   }
+  },
+  {
+   "id": "v20",
+   "stage": 9,
+   "title": "협상 어휘",
+   "items": [
+    {
+     "e": "meet halfway",
+     "k": "서로 절충하다",
+     "s": "Can we meet [halfway] on the price?",
+     "sk": "가격은 서로 절충할 수 있을까요?"
+    },
+    {
+     "e": "bottom line",
+     "k": "최저선, 핵심 결론",
+     "s": "What's your [bottom] line?",
+     "sk": "최저 얼마까지 가능하세요?"
+    },
+    {
+     "e": "terms",
+     "k": "조건",
+     "s": "Let's discuss the [terms].",
+     "sk": "조건을 논의합시다."
+    },
+    {
+     "e": "compromise",
+     "k": "타협",
+     "s": "We reached a [compromise].",
+     "sk": "타협점을 찾았어요."
+    },
+    {
+     "e": "It's a deal.",
+     "k": "그렇게 합시다.",
+     "s": "Okay, it's a [deal]!",
+     "sk": "좋아요, 그렇게 합시다!"
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "linking",
+    "words": [
+     "It's a deal",
+     "meet halfway",
+     "bottom line",
+     "Let's discuss it"
+    ]
+   }
+  },
+  {
+   "id": "v21",
+   "stage": 10,
+   "title": "크기와 정도",
+   "items": [
+    {
+     "e": "substantial",
+     "k": "상당한",
+     "s": "We saw a [substantial] increase in orders.",
+     "sk": "주문이 상당히 늘었어."
+    },
+    {
+     "e": "negligible",
+     "k": "무시해도 될 만큼 작은",
+     "s": "The difference is [negligible].",
+     "sk": "차이는 무시해도 될 정도야."
+    },
+    {
+     "e": "marginal",
+     "k": "미미한, 근소한",
+     "s": "There was only a [marginal] improvement.",
+     "sk": "개선은 미미한 수준이었어."
+    },
+    {
+     "e": "drastic",
+     "k": "과감한, 급격한",
+     "s": "We need to make [drastic] changes.",
+     "sk": "과감한 변화가 필요해."
+    },
+    {
+     "e": "tremendous",
+     "k": "엄청난",
+     "s": "She put in a [tremendous] amount of effort.",
+     "sk": "그녀는 엄청난 노력을 쏟았어."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "stress",
+    "words": [
+     "sub-STAN-tial",
+     "NEG-li-gi-ble",
+     "MAR-gin-al",
+     "DRAS-tic",
+     "tre-MEN-dous"
+    ]
+   }
+  },
+  {
+   "id": "v22",
+   "stage": 10,
+   "title": "성격 형용사",
+   "items": [
+    {
+     "e": "reliable",
+     "k": "믿을 만한",
+     "s": "She's very [reliable].",
+     "sk": "그녀는 정말 믿을 만해요."
+    },
+    {
+     "e": "outgoing",
+     "k": "외향적인",
+     "s": "He's [outgoing] and friendly.",
+     "sk": "그는 외향적이고 친절해요."
+    },
+    {
+     "e": "stubborn",
+     "k": "고집 센",
+     "s": "Don't be so [stubborn].",
+     "sk": "너무 고집부리지 마."
+    },
+    {
+     "e": "considerate",
+     "k": "배려심 있는",
+     "s": "Thanks for being so [considerate].",
+     "sk": "배려해 줘서 고마워."
+    },
+    {
+     "e": "ambitious",
+     "k": "야심 있는",
+     "s": "She's an [ambitious] engineer.",
+     "sk": "그녀는 야심 있는 엔지니어예요."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "rl",
+    "words": [
+     "reliable",
+     "really",
+     "friendly",
+     "rely",
+     "role"
+    ]
+   }
+  },
+  {
+   "id": "v23",
+   "stage": 10,
+   "title": "판단 형용사",
+   "items": [
+    {
+     "e": "reasonable",
+     "k": "합리적인",
+     "s": "The price is [reasonable].",
+     "sk": "가격이 합리적이에요."
+    },
+    {
+     "e": "ridiculous",
+     "k": "말도 안 되는",
+     "s": "That's [ridiculous]!",
+     "sk": "말도 안 돼!"
+    },
+    {
+     "e": "essential",
+     "k": "필수적인",
+     "s": "Water is [essential].",
+     "sk": "물은 필수예요."
+    },
+    {
+     "e": "optional",
+     "k": "선택적인",
+     "s": "This step is [optional].",
+     "sk": "이 단계는 선택이에요."
+    },
+    {
+     "e": "appropriate",
+     "k": "적절한",
+     "s": "Is this outfit [appropriate] for work?",
+     "sk": "이 옷 회사에 입기 적절해?"
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "stress",
+    "words": [
+     "REA-son-a-ble",
+     "ri-DIC-u-lous",
+     "es-SEN-tial",
+     "OP-tion-al",
+     "ap-PRO-pri-ate"
+    ]
+   }
+  },
+  {
+   "id": "v24",
+   "stage": 10,
+   "title": "감정 동사",
+   "items": [
+    {
+     "e": "appreciate",
+     "k": "고마워하다",
+     "s": "I [appreciate] your help.",
+     "sk": "도와줘서 고마워요."
+    },
+    {
+     "e": "regret",
+     "k": "후회하다",
+     "s": "I [regret] not studying harder.",
+     "sk": "더 열심히 공부 안 한 게 후회돼."
+    },
+    {
+     "e": "admire",
+     "k": "존경하다, 감탄하다",
+     "s": "I [admire] her courage.",
+     "sk": "그녀의 용기가 존경스러워."
+    },
+    {
+     "e": "worry about ~",
+     "k": "~를 걱정하다",
+     "s": "Don't [worry] about it.",
+     "sk": "걱정하지 마."
+    },
+    {
+     "e": "look up to ~",
+     "k": "~를 존경하다",
+     "s": "I look [up] to my father.",
+     "sk": "난 아버지를 존경해."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "rl",
+    "words": [
+     "appreciate",
+     "regret",
+     "admire",
+     "worry",
+     "really"
+    ]
+   }
+  },
+  {
+   "id": "v25",
+   "stage": 10,
+   "title": "말하기 동사",
+   "items": [
+    {
+     "e": "touch on ~",
+     "k": "(잠깐) 다루다, 언급하다",
+     "s": "I'll [touch] on that later.",
+     "sk": "그건 나중에 잠깐 다룰게요."
+    },
+    {
+     "e": "spell out",
+     "k": "하나하나 분명히 말하다",
+     "s": "Let me [spell] it out for you.",
+     "sk": "확실하게 짚어 줄게."
+    },
+    {
+     "e": "get ~ across",
+     "k": "(뜻을) 전달하다",
+     "s": "I couldn't get my point [across].",
+     "sk": "내 요점을 제대로 전달하지 못했어."
+    },
+    {
+     "e": "point out",
+     "k": "지적하다",
+     "s": "She pointed [out] a mistake.",
+     "sk": "그녀가 실수를 지적했어."
+    },
+    {
+     "e": "bring up",
+     "k": "(화제를) 꺼내다",
+     "s": "Don't [bring] up politics.",
+     "sk": "정치 얘기는 꺼내지 마."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "iee",
+    "words": [
+     "mention",
+     "explain",
+     "it",
+     "describe",
+     "this"
+    ]
+   }
+  },
+  {
+   "id": "v26",
+   "stage": 10,
+   "title": "변화 동사",
+   "items": [
+    {
+     "e": "streamline",
+     "k": "간소화하다, 효율화하다",
+     "s": "We need to [streamline] the approval process.",
+     "sk": "승인 절차를 간소화해야 해."
+    },
+    {
+     "e": "cut back on ~",
+     "k": "~을 줄이다",
+     "s": "I'm trying to cut [back] on sugar.",
+     "sk": "설탕을 줄이려고 해."
+    },
+    {
+     "e": "expand",
+     "k": "확장하다",
+     "s": "They plan to [expand] the business.",
+     "sk": "사업을 확장할 계획이에요."
+    },
+    {
+     "e": "maintain",
+     "k": "유지하다",
+     "s": "Try to [maintain] a healthy weight.",
+     "sk": "건강한 체중을 유지해 봐."
+    },
+    {
+     "e": "fine-tune",
+     "k": "미세 조정하다",
+     "s": "We just need to [fine-tune] the settings.",
+     "sk": "설정만 조금 다듬으면 돼."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "vb",
+    "words": [
+     "improve",
+     "volume",
+     "have",
+     "over",
+     "above"
+    ]
+   }
+  },
+  {
+   "id": "v27",
+   "stage": 10,
+   "title": "업무 구동사",
+   "items": [
+    {
+     "e": "carry out",
+     "k": "수행하다",
+     "s": "We'll [carry] out the test.",
+     "sk": "시험을 수행하겠습니다."
+    },
+    {
+     "e": "set up",
+     "k": "준비하다, 잡다",
+     "s": "Let's [set] up a meeting.",
+     "sk": "회의를 잡읍시다."
+    },
+    {
+     "e": "follow up",
+     "k": "후속 조치하다",
+     "s": "I'll follow [up] tomorrow.",
+     "sk": "내일 후속 연락할게요."
+    },
+    {
+     "e": "run out of ~",
+     "k": "~가 바닥나다",
+     "s": "We ran out of [time].",
+     "sk": "시간이 다 됐어요."
+    },
+    {
+     "e": "take over",
+     "k": "인수하다, 이어받다",
+     "s": "She'll take [over] the project.",
+     "sk": "그녀가 프로젝트를 이어받을 거예요."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "linking",
+    "words": [
+     "carry out",
+     "set up a meeting",
+     "follow up on it",
+     "run out of time"
+    ]
+   }
+  },
+  {
+   "id": "v28",
+   "stage": 10,
+   "title": "강조 부사",
+   "items": [
+    {
+     "e": "absolutely",
+     "k": "전적으로",
+     "s": "You're [absolutely] right.",
+     "sk": "전적으로 맞아요."
+    },
+    {
+     "e": "completely",
+     "k": "완전히",
+     "s": "I [completely] forgot.",
+     "sk": "완전히 잊어버렸어."
+    },
+    {
+     "e": "extremely",
+     "k": "극도로",
+     "s": "It's [extremely] important.",
+     "sk": "정말 중요해요."
+    },
+    {
+     "e": "slightly",
+     "k": "약간",
+     "s": "It's [slightly] different.",
+     "sk": "약간 달라요."
+    },
+    {
+     "e": "barely",
+     "k": "간신히, 거의 ~않다",
+     "s": "I [barely] slept last night.",
+     "sk": "어젯밤 거의 못 잤어."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "stress",
+    "words": [
+     "AB-so-lute-ly",
+     "com-PLETE-ly",
+     "ex-TREME-ly",
+     "SLIGHT-ly",
+     "BARE-ly"
+    ]
+   }
+  },
+  {
+   "id": "v29",
+   "stage": 10,
+   "title": "헷갈리는 단어 짝",
+   "items": [
+    {
+     "e": "lend",
+     "k": "빌려주다 (borrow는 빌리다)",
+     "s": "Can you [lend] me your pen?",
+     "sk": "펜 좀 빌려줄래?"
+    },
+    {
+     "e": "borrow",
+     "k": "빌리다",
+     "s": "Can I [borrow] your charger?",
+     "sk": "충전기 좀 빌려도 돼?"
+    },
+    {
+     "e": "raise",
+     "k": "올리다 (목적어 있음)",
+     "s": "Please [raise] your hand.",
+     "sk": "손을 들어 주세요."
+    },
+    {
+     "e": "rise",
+     "k": "오르다 (목적어 없음)",
+     "s": "Prices continue to [rise].",
+     "sk": "물가가 계속 올라요."
+    },
+    {
+     "e": "effect",
+     "k": "효과, 영향 (명사)",
+     "s": "The medicine had no [effect].",
+     "sk": "약이 효과가 없었어."
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "rl",
+    "words": [
+     "lend",
+     "borrow",
+     "raise",
+     "rise",
+     "really"
+    ]
+   }
+  },
+  {
+   "id": "v30",
+   "stage": 10,
+   "title": "콩글리시 바로잡기",
+   "items": [
+    {
+     "e": "laptop",
+     "k": "노트북 (notebook 아님)",
+     "s": "I left my [laptop] at home.",
+     "sk": "노트북을 집에 두고 왔어."
+    },
+    {
+     "e": "cell phone",
+     "k": "핸드폰",
+     "s": "My cell [phone] is dead.",
+     "sk": "핸드폰 배터리가 나갔어."
+    },
+    {
+     "e": "part-time job",
+     "k": "아르바이트",
+     "s": "I had a part-time [job] in college.",
+     "sk": "대학 때 아르바이트를 했어."
+    },
+    {
+     "e": "outlet",
+     "k": "콘센트",
+     "s": "Is there an [outlet] near here?",
+     "sk": "근처에 콘센트 있어?"
+    },
+    {
+     "e": "remote control",
+     "k": "리모컨",
+     "s": "Where's the remote [control]?",
+     "sk": "리모컨 어디 있어?"
+    }
+   ],
+   "dialog": [],
+   "pron": {
+    "key": "final",
+    "words": [
+     "laptop",
+     "job",
+     "outlet",
+     "left",
+     "dead"
+    ]
+   }
   }
  ],
  "tracks": [
@@ -2861,7 +5624,9 @@
    "title": "단어",
    "stages": [
     5,
-    6
+    6,
+    9,
+    10
    ]
   },
   {
@@ -2869,7 +5634,8 @@
    "title": "회화",
    "stages": [
     0,
-    1
+    1,
+    7
    ]
   },
   {
@@ -2878,7 +5644,8 @@
    "stages": [
     2,
     3,
-    4
+    4,
+    8
    ]
   }
  ],
@@ -3053,5 +5820,28 @@
     ]
    ]
   }
- }
+ },
+ "changed": [
+  "v2-3",
+  "v5-0",
+  "v5-1",
+  "v6-0",
+  "v6-1",
+  "v6-4",
+  "v7-0",
+  "v7-4",
+  "v8-0",
+  "v8-1",
+  "v8-2",
+  "v8-4",
+  "v9-0",
+  "v9-1",
+  "v9-3",
+  "v9-4",
+  "v10-0",
+  "v10-1",
+  "l15-0",
+  "l17-2",
+  "l19-2"
+ ]
 }

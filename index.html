@@ -141,6 +141,26 @@ textarea{width:100%;min-height:90px;font:14px/1.4 monospace;border-radius:12px;b
 .pcard{background:var(--card);border-radius:18px;padding:16px}
 .pcard h3{margin:0 0 6px;font-size:20px;color:var(--moon)}
 .pcard p{margin:0 0 12px;font-size:15px}
+.goalrow{display:flex;justify-content:space-between;align-items:baseline;margin:30px 0 0}
+.goalrow h2{margin:0}.goalrow span{color:var(--muted);font-size:14px}
+.wkdots{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:10px 0 4px}
+.wkdots span{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;color:var(--muted)}
+.wkdots i{width:100%;aspect-ratio:1;max-width:40px;border-radius:50%;background:var(--card);display:block}
+.wkdots .on i{background:var(--moon)}.wkdots .today i{outline:2px solid var(--acc);outline-offset:2px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:10px}
+.cal span{aspect-ratio:1;border-radius:8px;background:var(--card);font-size:12px;color:var(--muted);display:flex;align-items:center;justify-content:center}
+.cal span.on{background:var(--moon);color:var(--deep);font-weight:600}.cal span.emp{background:none}.cal span.today{outline:2px solid var(--acc)}
+.calhd{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:12px;font-size:12px;color:var(--muted);text-align:center}
+.mission{background:linear-gradient(135deg,#2c2760,#3a2f6e);border:1px solid var(--acc);border-radius:18px;padding:16px;margin-top:26px}
+.mission h3{margin:0 0 4px;font-size:19px;color:var(--acc)}.mission p{margin:0 0 12px;font-size:15px;color:var(--muted)}
+.badges{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}
+.badge{background:var(--card);border-radius:14px;padding:10px 4px;text-align:center;font-size:12px;color:var(--muted);line-height:1.3}
+.badge svg{width:34px;height:34px;display:block;margin:0 auto 4px}
+.badge.got{color:var(--ink);background:var(--card2)}.badge:not(.got) svg{opacity:.3}
+.saidlist{text-align:left;margin-top:16px}
+.saidlist .card{margin-bottom:8px}
+.newbadge{display:flex;gap:10px;align-items:center;text-align:left;background:var(--card2);border-radius:14px;padding:10px 12px;margin-top:8px}
+.newbadge svg{width:38px;height:38px;flex:none}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:12px;background:var(--card2);font-family:Outfit;font-size:17px;min-height:44px}
 .chip svg{width:16px;height:16px}
@@ -178,7 +198,7 @@ textarea{width:100%;min-height:90px;font:14px/1.4 monospace;border-radius:12px;b
 <div id="sheet"></div>
 <script>
 {
-const APP_VERSION="1.4.0";
+const APP_VERSION="1.5.0";
 let CUR={},STAGES=[],L=[],TRACKS=[],PRON={};
 const ITEMS={};
 const INT=[0,1,3,7,14,30];
@@ -223,7 +243,7 @@ const ICON={
 
 /* ---------- 저장 ---------- */
 const KEY="tonight-english-v1";
-const fresh=()=>({v:1,done:{},srs:{},days:{},weak:{},ps:{},rate:0.9,sound:true,track:"auto",ratio:"111",updatedAt:0});
+const fresh=()=>({v:1,done:{},srs:{},days:{},weak:{},ps:{},rate:0.9,sound:true,track:"auto",ratio:"111",said:{},goal:5,badges:{},mis:{},best:0,cv:[],updatedAt:0});
 let S=fresh();
 try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(fresh(),JSON.parse(raw))}catch(e){}
 function save(){S.updatedAt=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
@@ -367,6 +387,10 @@ function loadCurriculum(c){
  L=c.lessons.map(l=>({id:l.id,st:l.stage,t:l.title,items:l.items.map(x=>[x.e,x.k,x.s,x.sk]),d:l.dialog.map(x=>[x.who,x.en,x.ko]),pron:l.pron}));
  for(const k in ITEMS)delete ITEMS[k];
  L.forEach(l=>l.items.forEach((it,i)=>{ITEMS[l.id+"-"+i]={id:l.id+"-"+i,l:l.id,e:it[0],k:it[1],s:it[2],sk:it[3]}}));
+ // 표현이 바뀐 문항: 이미 배운 문항이면 새 표현이 바로 복습에 나오도록 오늘로 당겨요 (한 번만)
+ const cv=new Set(S.cv||[]);let ch=false;
+ (c.changed||[]).forEach(k=>{if(cv.has(k))return;cv.add(k);ch=true;if(S.srs[k]){S.srs[k].b=1;S.srs[k].due=today()}delete S.said[k]});
+ if(ch){S.cv=[...cv];save()}
 }
 const trackOf=l=>TRACKS.find(t=>t.stages.includes(l.st));
 const lessonsIn=tr=>L.filter(l=>tr.stages.includes(l.st));
@@ -424,7 +448,7 @@ function startClass(lessonId){
  }
  if(l){if(ex.length)ex.push({t:"label",txt:"새 레슨 · "+l.t,sub:(trackOf(l)||{}).title+" · "+STAGES[l.st].t});ex=ex.concat(buildLesson(l))}
  if(!ex.length)return;
- R={ex,i:0,lesson:l||null,res:{},start:Date.now(),answered:false,ok:false,sel:null,order:[],pts:[],weakNew:new Set()};
+ R={ex,i:0,lesson:l||null,res:{},start:Date.now(),answered:false,ok:false,sel:null,order:[],pts:[],weakNew:new Set(),newSaid:[]};
  view="lesson";renderEx();onEnter();
 }
 function closeLesson(){Mic.stop();if(recState)recState.stop();R=null;view="home";dock.hidden=true;renderHome()}
@@ -437,29 +461,80 @@ function finish(){
   else{const b=c?(r.ok?Math.max(1,c.b):1):(r.ok?2:1);S.srs[id]=Object.assign(c||{},{b,due:addDays(t,INT[b]),n:(c&&c.n||0)+1})}
  }
  if(R.lesson)S.done[R.lesson.id]=S.done[R.lesson.id]||t;
+ if(R.mission)S.mis[R.mission]=S.mis[R.mission]||t;
  const mins=Math.max(1,Math.round((Date.now()-R.start)/60000));
- S.days[t]=(S.days[t]||0)+mins;save();sfx.done();
+ S.days[t]=(S.days[t]||0)+mins;const nb=checkBadges();save();sfx.done();
+ const ns=R.newSaid||[],g=S.goal||5,wn=weekDone(t);
  const total=Object.keys(R.res).length,ok=Object.values(R.res).filter(x=>x.ok).length;
  const avg=R.pts.length?Math.round(R.pts.reduce((a,b)=>a+b,0)/R.pts.length):null;
  const wk=[...R.weakNew];
  view="end";dock.hidden=false;dock.className="dock";
  app.innerHTML=`<div class="end"><svg class="pop" width="120" height="120" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#fbe9b733"/><circle cx="60" cy="60" r="40" fill="#fbe9b7"/><circle cx="76" cy="50" r="34" fill="#16133a"/></svg>
- <h1>오늘 클래스 끝!</h1><p style="color:var(--muted)">${esc(R.lesson?R.lesson.t:"복습")} · 약 ${mins}분</p>
- <div class="stats" style="justify-content:center;margin-top:18px"><div class="stat"><b>${ok}/${total}</b>표현 정답</div>${avg!=null?`<div class="stat"><b>${avg}점</b>발음 평균</div>`:""}<div class="stat"><b>${streak()}일</b>연속 학습</div></div>
+ <h1>${R.mission?"실전 미션 "+R.mission+" 완주!":"오늘 클래스 끝!"}</h1><p style="color:var(--muted)">${esc(R.lesson?R.lesson.t:R.mission?"최근 10레슨 실전 점검":"복습")} · 약 ${mins}분</p>
+ <div class="stats" style="justify-content:center;margin-top:18px"><div class="stat"><b>${ok}/${total}</b>표현 정답</div>${avg!=null?`<div class="stat"><b>${avg}점</b>발음 평균</div>`:""}<div class="stat"><b>${streak()}일</b>연속 학습</div><div class="stat"><b>${wn}/${g}일</b>이번 주</div></div>
+ ${ns.length?`<div class="pcard saidlist"><h3>오늘 말할 수 있게 된 문장 ${ns.length}개</h3><p style="color:var(--muted)">처음으로 소리 내어 통과한 문장이에요. 지금까지 모두 ${saidN()}문장.</p>${ns.map(id=>{const it=ITEMS[id];return `<div class="card"><div class="txt"><div class="e">${esc(plain(it.s))}</div><div class="k">${esc(it.sk)}</div></div><button class="spk" data-say="${esc(plain(it.s))}" aria-label="듣기">${ICON.spk}</button></div>`}).join("")}</div>`:""}
+ ${nb.length?`<div style="margin-top:14px">${nb.map(n=>{const b=BADGES.find(x=>x[1]===n);return `<div class="newbadge">${medal(true,badgeMark(b[0]))}<div><b>새 배지 · ${esc(n)}</b><div class="note" style="margin:0">홈 화면 배지 모음에 추가됐어요.</div></div></div>`}).join("")}</div>`:""}
+ ${wn>=g&&S.days[t]===mins?`<p class="note" style="margin-top:12px;color:var(--moon)">이번 주 목표 ${g}일을 채웠어요!</p>`:""}
+ ${!R.mission&&missionAvail()?`<p class="note" style="margin-top:12px;color:var(--acc)">실전 미션 ${missionAvail()}이 열렸어요. 홈에서 도전할 수 있어요.</p>`:""}
  ${wk.length?`<div class="pcard" style="text-align:left;margin-top:16px"><h3>내일 다시 연습할 발음</h3><div class="chips">${wk.slice(0,8).map(w=>`<button class="chip" data-say="${esc(w)}">${esc(w)} ${ICON.spk}</button>`).join("")}</div></div>`:""}
  <p class="note" style="margin-top:18px">틀린 표현과 약한 발음은 복습 일정에 맞춰 다시 나와요. 화면 끄고 푹 자요.</p></div>`;
  app.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>speak(b.dataset.say,b,0.75));
+ if(nb.length)setTimeout(()=>tone([659.25,783.99,1046.5,1318.5],"triangle",0.3,0.09,0.12),900);
  dock.innerHTML=`<div class="in"><button class="cta" id="home">홈으로</button></div>`;
  $("#home").onclick=closeLesson;R=null;
 }
 function streak(){let n=0,d=today();if(!S.days[d])d=addDays(d,-1);while(S.days[d]){n++;d=addDays(d,-1)}return n}
+
+/* ---------- 성취: 말할 수 있게 된 문장, 주간 목표, 배지, 실전 미션 ---------- */
+const dow=d=>{const [y,m,dd]=d.split("-").map(Number);return (new Date(y,m-1,dd).getDay()+6)%7};// 월=0
+const weekStart=d=>addDays(d,-dow(d));
+const weekDone=d=>{const w=weekStart(d);let n=0;for(let i=0;i<7;i++)if(S.days[addDays(w,i)])n++;return n};
+function goalWeeks(){const ws={};Object.keys(S.days).forEach(d=>{const w=weekStart(d);ws[w]=(ws[w]||0)+1});return Object.values(ws).filter(n=>n>=(S.goal||5)).length}
+function bestStreak(){let b=0;Object.keys(S.days).forEach(d=>{if(S.days[addDays(d,-1)])return;let n=0,x=d;while(S.days[x]){n++;x=addDays(x,1)}b=Math.max(b,n)});return b}
+const doneN=()=>L.filter(l=>S.done[l.id]).length;
+const saidN=()=>Object.keys(S.said).filter(k=>ITEMS[k]).length;
+const misN=()=>Object.keys(S.mis).length;
+const trDone=id=>{const t=TRACKS.find(x=>x.id===id);return t&&lessonsIn(t).length>0&&lessonsIn(t).every(l=>S.done[l.id])};
+const BADGES=[
+ ["first","첫 클래스",()=>doneN()>=1],["l10","레슨 10개",()=>doneN()>=10],["l30","레슨 30개",()=>doneN()>=30],["l60","레슨 60개",()=>doneN()>=60],
+ ["st3","3일 연속",()=>bestStreak()>=3],["st7","7일 연속",()=>bestStreak()>=7],["st30","30일 연속",()=>bestStreak()>=30],["wk1","주간 목표 달성",()=>goalWeeks()>=1],
+ ["wk4","주간 목표 4번",()=>goalWeeks()>=4],["say30","말한 문장 30",()=>saidN()>=30],["say100","말한 문장 100",()=>saidN()>=100],["say300","말한 문장 300",()=>saidN()>=300],
+ ["p90","발음 90점",()=>(S.best||0)>=90],["m1","첫 실전 미션",()=>misN()>=1],["m3","실전 미션 3개",()=>misN()>=3],["m9","실전 미션 9개",()=>misN()>=9],
+ ["tv","단어 트랙 완주",()=>trDone("vocab")],["td","회화 트랙 완주",()=>trDone("daily")],["tb","비즈니스 트랙 완주",()=>trDone("biz")],["all","90레슨 완주",()=>L.length>0&&doneN()>=L.length]
+];
+function checkBadges(){const nw=[];const t=today();BADGES.forEach(([id,name,f])=>{if(!S.badges[id]&&f()){S.badges[id]=t;nw.push(name)}});return nw}
+function medal(got,txt){return `<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M13 2h6l3 12h-6zM27 2h-6l-3 12h6z" fill="${got?"#ff8a5c":"#6b64a3"}"/><circle cx="20" cy="25" r="12" fill="${got?"#fbe9b7":"#6b64a3"}"/><circle cx="20" cy="25" r="8.5" fill="none" stroke="${got?"#16133a":"#2c2760"}" stroke-width="1.5"/><text x="20" y="29" text-anchor="middle" font-size="10" font-weight="700" fill="#16133a" font-family="Outfit,sans-serif">${esc(txt||"")}</text></svg>`}
+const badgeMark=id=>({first:"1",l10:"10",l30:"30",l60:"60",st3:"3",st7:"7",st30:"30",wk1:"W",wk4:"4W",say30:"30",say100:"100",say300:"300",p90:"90",m1:"M",m3:"M3",m9:"M9",tv:"V",td:"D",tb:"B",all:"90"}[id]||"");
+// 실전 미션: 레슨 10개를 끝낼 때마다 하나씩 열려요. 그 10개 레슨의 표현을 한국어만 보고 말하고, 대화 하나를 끝까지 해요.
+function doneOrder(){return L.filter(l=>S.done[l.id]).sort((a,b)=>S.done[a.id]<S.done[b.id]?-1:S.done[a.id]>S.done[b.id]?1:L.indexOf(a)-L.indexOf(b))}
+function missionAvail(){const n=Math.floor(doneN()/10);for(let k=1;k<=n;k++)if(!S.mis[k])return k;return 0}
+function missionInfo(k){const src=doneOrder().slice((k-1)*10,k*10);const wd=src.filter(l=>l.d&&l.d.length).reverse();
+ const dl=wd.find(l=>(trackOf(l)||{}).id==="biz")||wd[0]||null;return {src,dl}}
+function startMission(k){
+ const {src,dl}=missionInfo(k);if(!src.length)return;
+ const ids=shuffle(src.flatMap(l=>l.items.map((_,i)=>l.id+"-"+i))).slice(0,6);
+ let ex=[{t:"label",txt:"실전 미션 "+k,sub:"최근 레슨 10개의 표현을 한국어만 보고 말해요."+(dl?" 마지막은 「"+dl.t+"」 대화 완주예요.":"")}];
+ ex=ex.concat(ids.map(id=>({t:"say",id,rev:S.srs[id]?1:0})));
+ if(dl)ex.push({t:"label",txt:"대화 완주 · "+dl.t,sub:"상대 말을 듣고 내 차례에 영어로 말해요."},{t:"dialog",lines:dl.d,pos:0,done:[]});
+ R={ex,i:0,lesson:null,mission:k,res:{},start:Date.now(),answered:false,ok:false,sel:null,order:[],pts:[],weakNew:new Set(),newSaid:[]};
+ view="lesson";renderEx();onEnter();
+}
+function goalHTML(){const t=today(),w=weekStart(t),g=S.goal||5,n=weekDone(t);
+ return `<div class="goalrow"><h2>이번 주 목표</h2><span>${n>=g?"달성! "+n+"/"+g+"일":n+"/"+g+"일 · "+(g-n)+"일 남음"}</span></div>
+ <div class="wkdots" aria-label="이번 주 학습한 날">${["월","화","수","목","금","토","일"].map((x,i)=>{const d=addDays(w,i);return `<span class="${S.days[d]?"on":""} ${d===t?"today":""}"><i></i>${x}</span>`}).join("")}</div>`}
+function calHTML(){const t=today(),[y,m]=t.split("-").map(Number);const first=dstr(new Date(y,m-1,1)),nd=new Date(y,m,0).getDate();
+ let cells="";for(let i=0;i<dow(first);i++)cells+='<span class="emp"></span>';let days=0,mins=0;
+ for(let i=1;i<=nd;i++){const d=dstr(new Date(y,m-1,i));if(S.days[d]){days++;mins+=S.days[d]}cells+=`<span class="${S.days[d]?"on":""} ${d===t?"today":""}" title="${d}${S.days[d]?" · "+S.days[d]+"분":""}">${i}</span>`}
+ return `<div class="goalrow"><h2>${m}월 학습 달력</h2><span>${days}일 · ${mins}분</span></div><div class="calhd">${["월","화","수","목","금","토","일"].map(x=>`<span>${x}</span>`).join("")}</div><div class="cal">${cells}</div>`}
+function badgesHTML(){const got=BADGES.filter(b=>S.badges[b[0]]).length;
+ return `<div class="goalrow"><h2>배지</h2><span>${got}/${BADGES.length}</span></div><div class="badges">${BADGES.map(([id,name])=>`<div class="badge ${S.badges[id]?"got":""}" title="${S.badges[id]?S.badges[id]+" 획득":"아직"}">${medal(!!S.badges[id],badgeMark(id))}${esc(name)}</div>`).join("")}</div>`}
 
 /* ---------- 홈 ---------- */
 function renderHome(){
  dock.hidden=true;
  const nl=nextLesson(),due=dueIds().length,wk=weakDue().length,t=today(),doneToday=!!S.days[t];
  const days=[...Array(14)].map((_,i)=>addDays(t,i-13));
- const avg=avgPs(7);
+ const avg=avgPs(7),mk=missionAvail();
  let plan;
  const rv=Math.min(due,5)+(wk?1:0);
  if(nl)plan=(rv?"복습 "+rv+"문제 + ":"")+"「"+nl.t+"」 ("+((trackOf(nl)||{}).title||"")+") · 약 "+(rv?9:7)+"분";
@@ -478,19 +553,22 @@ function renderHome(){
   <div class="top"><span class="brand">오늘밤 영어</span><span class="top-r">${soundBtn()}<button class="icon-btn" id="set" aria-label="설정">${ICON.gear}</button></span></div>
   <h1>${doneToday?"오늘 클래스 완료":"자기 전 10분,<br>영어로 말하기"}</h1>
   <p class="sub">${doneToday?"잘했어요. 더 하고 싶으면 한 번 더 해도 좋아요.":"단어, 회화, 비즈니스 영어를 고르게. 발음 교정까지 하루 한 클래스."}</p>
-  <div class="stats"><div class="stat"><b>${streak()}일</b>연속</div><div class="stat"><b>${avg!=null?avg+"점":"-"}</b>발음(7일)</div><div class="stat"><b>${due}</b>복습 표현</div><div class="stat"><b>${Object.keys(S.weak).length}</b>발음 약점</div></div>
+  <div class="stats"><div class="stat"><b>${streak()}일</b>연속</div><div class="stat"><b>${avg!=null?avg+"점":"-"}</b>발음(7일)</div><div class="stat"><b>${saidN()}</b>말한 문장</div><div class="stat"><b>${due}</b>복습 표현</div><div class="stat"><b>${Object.keys(S.weak).length}</b>발음 약점</div></div>
   <div class="seg wide" id="trk" role="group" aria-label="오늘 수업 트랙">${[["auto","자동"],...TRACKS.map(t=>[t.id,t.id==="biz"?"비즈니스":t.title])].map(([v,tx])=>`<button data-v="${v}" class="${S.track===v?"on":""}">${tx}</button>`).join("")}</div>
   <button class="cta" id="go" ${!nl&&!rv?"disabled":""}>${doneToday?"한 클래스 더 하기":"오늘의 클래스 시작"}</button>
   <p class="plan">${esc(plan)}${S.track==="auto"?"<br>자동: "+esc(ratio().label)+" 비율 유지 (설정에서 변경)":""}</p>
  </header>
- <h2>최근 2주</h2>
- <div class="week" aria-label="최근 14일 학습 기록">${days.map(d=>`<span class="${S.days[d]?"on":""} ${d===t?"today":""}" title="${d}"></span>`).join("")}</div>
+ ${mk?(()=>{const {src,dl}=missionInfo(mk);return `<div class="mission"><h3>실전 미션 ${mk}</h3><p>레슨 10개를 끝내서 열렸어요. 그동안 배운 표현 6개를 한국어만 보고 말하고${dl?", 「"+esc(dl.t)+"」 대화를 끝까지 해요":""}. 약 5분.</p><button class="cta" id="msn">미션 도전</button></div>`})():`<p class="note" style="margin-top:22px">다음 실전 미션까지 레슨 ${10-doneN()%10}개</p>`}
+ ${goalHTML()}
+ ${calHTML()}
+ ${badgesHTML()}
  ${TRACKS.map(tr=>{const ls=lessonsIn(tr),dn=ls.filter(l=>S.done[l.id]).length;
   return `<div class="trk"><h2>${esc(tr.title)}</h2><span>${dn}/${ls.length} 레슨</span></div><div class="tbar"><i style="width:${ls.length?dn/ls.length*100:0}%"></i></div>`+
   tr.stages.map(si=>`<h2 style="font-size:17px">${esc(STAGES[si].t)}</h2><p class="stage-note">${esc(STAGES[si].d)}</p><ul class="path">${L.filter(l=>l.st===si).map(l=>{const n=lessonsIn(tr).indexOf(l)+1,d2=S.done[l.id],nx=nl&&nl.id===l.id;const P=l.pron&&PRON[l.pron.key];
    return `<li><button class="node ${d2?"done":""} ${nx?"next":""}" data-l="${l.id}"><span class="dot">${n}</span><span><span class="tt">${esc(l.t)}</span>${nx?'<span class="pill">다음</span>':""}<small>${P?"발음: "+esc(P.title):""}</small></span></button></li>`}).join("")}</ul>`).join("")}).join("")}
  <p class="foot">마이크는 말하기 문제에서만 자동으로 켜지고, 문제를 넘기면 꺼져요. 발음 점수는 음성인식 결과(단어 일치율과 인식 확신도)로 계산한 추정치예요.<br>진도는 이 폰에 저장돼요 · 앱 ${APP_VERSION} · 커리큘럼 ${esc(CUR.version||"-")}</p>`;
  $("#go").onclick=()=>startClass();
+ const msb=$("#msn");if(msb)msb.onclick=()=>startMission(mk);
  $("#set").onclick=openSettings;
  $("#trk").querySelectorAll("button").forEach(b=>b.onclick=()=>{S.track=b.dataset.v;save();renderHome()});
  app.querySelectorAll(".node").forEach(b=>b.onclick=()=>startClass(b.dataset.l));
@@ -564,7 +642,8 @@ function judge(alts,ex,typed){
  const ok=ev.r>=passLine(ex);
  const again=R.answered&&ex.t!=="dialog";
  R.tries=(R.tries||0)+1;if(!typed)R.hist.push(ev.pts);
- if(!typed){R.pts.push(ev.pts);logScore(ev.pts)}
+ if(!typed){R.pts.push(ev.pts);logScore(ev.pts);if(ev.pts>(S.best||0))S.best=ev.pts}
+ if(ok&&!typed&&ex.id&&(ex.t==="repeat"||ex.t==="say")&&!S.said[ex.id]){S.said[ex.id]=today();R.newSaid.push(ex.id)}
  const hitWords=ev.words.filter((w,i)=>ev.hit[i]);
  weakHit(hitWords);
  if(!ok&&!typed&&ev.r>=0.4&&ev.miss.length<=3){const nw=ev.miss.filter(w=>w.length>=3&&!STOP.has(w));weakAdd(nw);nw.forEach(w=>R.weakNew.add(w))}
@@ -674,6 +753,7 @@ function openSettings(){
  sheet.innerHTML=`<div class="sheet" id="sh"><div class="in" role="dialog" aria-label="설정"><h3>설정</h3>
  <div class="row"><span>원어민 음성 속도</span><div class="seg" id="rate">${[[0.75,"천천히"],[0.9,"보통"],[1.05,"빠르게"]].map(([v,t])=>`<button data-v="${v}" class="${S.rate===v?"on":""}">${t}</button>`).join("")}</div></div>
  <div class="row" style="flex-wrap:wrap"><span>자동 수업 비율</span><div class="seg" id="ratioset" style="flex-wrap:wrap">${Object.entries(RATIOS).map(([k,v])=>`<button data-v="${k}" class="${(S.ratio||"111")===k?"on":""}">${k[0]}:${k[1]}:${k[2]}</button>`).join("")}</div><span class="note" style="width:100%">단어 : 회화 : 비즈니스 순서예요. 지금은 ${esc(ratio().label)}</span></div>
+ <div class="row"><span>주간 목표</span><div class="seg" id="goalset">${[3,4,5,6,7].map(v=>`<button data-v="${v}" class="${(S.goal||5)===v?"on":""}">${v}일</button>`).join("")}</div></div>
  <div class="row"><span>효과음·진동</span><div class="seg" id="sndset"><button data-v="1" class="${S.sound?"on":""}">켜기</button><button data-v="0" class="${S.sound?"":"on"}">끄기</button></div></div>
  <div class="row"><span>마이크</span><span class="note" style="text-align:right">${Mic.SR?"브라우저 음성인식 사용":"음성인식 미지원 (입력으로 대체)"}</span></div>
  <div class="row"><span>버전</span><span class="note" style="text-align:right">앱 ${APP_VERSION} · 커리큘럼 ${esc(CUR.version||"-")} (${L.length}레슨)</span></div>
@@ -686,6 +766,7 @@ function openSettings(){
  $("#sh").onclick=e=>{if(e.target.id==="sh"){sheet.innerHTML="";if(view==="home")renderHome()}};
  $("#rate").querySelectorAll("button").forEach(b=>b.onclick=()=>{S.rate=+b.dataset.v;save();openSettings();speakP("This is the speed.",S.rate)});
  $("#ratioset").querySelectorAll("button").forEach(b=>b.onclick=()=>{S.ratio=b.dataset.v;save();openSettings()});
+ $("#goalset").querySelectorAll("button").forEach(b=>b.onclick=()=>{S.goal=+b.dataset.v;save();openSettings()});
  $("#sndset").querySelectorAll("button").forEach(b=>b.onclick=()=>{S.sound=b.dataset.v==="1";save();openSettings();if(S.sound)sfx.ok()});
  $("#bk").onclick=()=>{const blob=new Blob([JSON.stringify(S)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="오늘밤영어-백업-"+today()+".json";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
  $("#rsb").onclick=()=>{$("#rsbox").hidden=false};
@@ -697,6 +778,7 @@ function openSettings(){
 async function boot(){
  try{const r=await fetch("curriculum/curriculum.json",{cache:"no-cache"});loadCurriculum(await r.json())}
  catch(e){app.innerHTML='<p style="padding:40px 0">커리큘럼을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.</p>';return}
+ if(checkBadges().length)save();
  renderHome();
 }
 boot();
